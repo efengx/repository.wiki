@@ -15,6 +15,7 @@ kubectl get pods --all-namespaces
 
 # 查看集群状态（web查看）
 minikube deshboard
+http://192.168.99.100:30000/
 
 # 查看集群节点的详细信息
 kubectl describe nodes
