@@ -27,3 +27,4 @@ kubectl describe nodes
 ## document
 [kubernetes](https://kubernetes.io/cn/docs/tasks/administer-cluster/kubelet-config-file/)
 
+
