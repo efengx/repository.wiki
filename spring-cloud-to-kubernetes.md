@@ -1,5 +1,5 @@
 ## setup minikube(本机运行测试环境)
-(使用阿里云源安装minikube)[https://yq.aliyun.com/articles/221687]
+[使用阿里云源安装minikube](https://yq.aliyun.com/articles/221687)
 
 ## kubernetes command
 ```text
