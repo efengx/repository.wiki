@@ -21,9 +21,6 @@ http://192.168.99.100:30000/
 kubectl describe nodes
 ```
 
-## docker images
-
-
 ## document
 [kubernetes](https://kubernetes.io/cn/docs/tasks/administer-cluster/kubelet-config-file/)
 
