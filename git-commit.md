@@ -1,0 +1,35 @@
+### 查看远程分支
+```text
+git branch -r
+git branch
+```
+
+### 拉取远程分支
+```text
+git fetch origin 远程分支:本地分支
+```
+
+### 切换本地分支
+```text
+git checkout 本地分支
+```
+
+### 合并本地分支到远程分支
+```text
+git add .
+git commit -m 'code commit'
+git push origin 本地分支:远程分支
+```
+
+### 将当前分支合并到远程master分支
+```text
+git merge master
+```
+
+### 解决冲突
+```text
+# 查看冲突文件
+git status
+
+
+```
