@@ -30,6 +30,11 @@ git merge master
 ```text
 # 查看冲突文件
 git status
+```
 
-
+### 删除remote git 中的文件，保留local文件
+```text
+git rm -r --cache .idea
+git commit -m 'delete remote git .idea dir'
+git push
 ```
