@@ -38,3 +38,12 @@ git rm -r --cache .idea
 git commit -m 'delete remote git .idea dir'
 git push
 ```
+
+### 回滚到指定分支
+```text
+git reset --hard [version id]
+# 删除本地分支
+git branch -D [branchName]
+# 删除远程分支
+git push origin :br  (origin 后面有空格)
+```
