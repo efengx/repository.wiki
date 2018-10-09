@@ -1,5 +1,5 @@
 ```text
 # sudo mysql -u root -p
-msyql> show global variables like '%timeout%'
-msyql> set global wait_timeout=10
+msyql> show global variables like '%timeout%';
+msyql> set global wait_timeout=6000;
 ```
