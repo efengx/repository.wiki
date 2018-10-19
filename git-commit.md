@@ -7,7 +7,7 @@ git remote add origin 远程分支url
 git remote -v
 
 # 第一次提交
-git push --set-upstream origin 3.0
+git push --set-upstream origin master
 ```
 
 ### 查看远程分支
