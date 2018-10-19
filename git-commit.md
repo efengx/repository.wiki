@@ -1,3 +1,15 @@
+### 将本地代码发送到服务器
+```text
+# 删除remote
+git remote rm origin 
+git remote add origin 远程分支url
+# 查看本地链接
+git remote -v
+
+# 第一次提交
+git push --set-upstream origin 3.0
+```
+
 ### 查看远程分支
 ```text
 git branch -r
