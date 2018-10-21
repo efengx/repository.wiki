@@ -16,6 +16,8 @@ git branch -r
 git branch
 # 创建本地分支
 git branch 本地分支
+# 删除本地分支
+git branch -d 本地分支
 ```
 
 ### 拉取远程分支
