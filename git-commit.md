@@ -18,6 +18,8 @@ git branch
 git branch 本地分支
 # 删除本地分支
 git branch -d 本地分支
+# 删除远程分支
+git push origin :远程分支
 ```
 
 ### 拉取远程分支
@@ -62,4 +64,21 @@ git reset --hard [version id]
 git branch -D [branchName]
 # 删除远程分支
 git push origin :br  (origin 后面有空格)
+```
+
+
+### 将本地编译后的文件push到github指定的分支
+```bush
+# 创建并切换到test_01分支
+git checkout -b test_01
+# 构建项目
+yarn run build
+# 将需要push的文件加入add
+git add -f dist
+git add index.html
+# 查看暂存区内容
+git status
+# 将暂村区内容提交到git 分支
+git push origin test_01:test_01
+
 ```
