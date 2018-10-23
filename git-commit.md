@@ -82,3 +82,16 @@ git status
 git push origin test_01:test_01
 
 ```
+
+### 保存工作状态
+```text
+git stash
+git stash list
+git stash pop --index
+git stash pop stash@{1}
+git stash pop
+
+git stash apply [–index] [stash_id]
+git stash drop [stash_id]
+git stash clear
+```
