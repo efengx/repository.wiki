@@ -94,6 +94,7 @@ git stash pop
 git stash apply [–index] [stash_id]
 git stash drop [stash_id]
 git stash clear
+git stash save '描述信息'
 ```
 
 ### 本地分支
