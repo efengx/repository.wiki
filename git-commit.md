@@ -84,7 +84,7 @@ git push origin test_01:test_01
 ```
 
 ### 保存工作状态
-```text
+```bush
 git stash
 git stash list
 git stash pop --index
@@ -94,4 +94,10 @@ git stash pop
 git stash apply [–index] [stash_id]
 git stash drop [stash_id]
 git stash clear
+```
+
+### 本地分支
+```bush
+# 将远程分支合并到当前本地分支
+git pull origin 远程分支:本地分支
 ```
