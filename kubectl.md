@@ -9,4 +9,6 @@ kubectl get po --namespace=[test-rabbitmq]
 # 根据yaml配置文件创建pods
 kubectl create -f [./spring-cloud-config.yaml]
 
+# 查看pods日志流
+kubectl logs -f [spring-cloud-demo-xxx] --namespace=[test-spring-cloud]
 ```
