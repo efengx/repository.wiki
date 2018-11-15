@@ -1,0 +1,1 @@
+![spring-cloud-framework](https://github.com/efengx/repository/blob/master/img/diagram-distributed-systems.svg)
