@@ -29,3 +29,9 @@ API使用者（浏览器，设备，其他API）的单一入口点及路由。�
 * 声明性REST客户端: Feign创建使用JAX-RS或Spring MVC注释修饰的接口的动态实现
 * 客户端负载均衡器: Ribbon
 * 路由器和过滤器：Zuul过滤器的自动注册，以及反向代理创建的配置方法的简单约定 
+
+# Spring Cloud zuul 超时
+[zuul超时](http://cloud.spring.io/spring-cloud-static/Edgware.SR3/single/spring-cloud.html#_zuul_timeouts)
+```text
+默认的 Hystrix 超时时间 =（ribbon.ConnectTimeout + ribbon.ReadTimeout）*（ribbon.MaxAutoRetries + 1）*（ribbon.MaxAutoRetriesNextServer + 1）
+```
