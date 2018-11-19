@@ -36,4 +36,31 @@ API使用者（浏览器，设备，其他API）的单一入口点及路由。�
 ```text
 默认的 Hystrix 超时时间 =（ribbon.ConnectTimeout + ribbon.ReadTimeout）*（ribbon.MaxAutoRetries + 1）*（ribbon.MaxAutoRetriesNextServer + 1）
 ```
+* 配置
+```yaml
+#hystrix:
+#  command:
+#    default:
+#      execution:
+#        timeout:
+#          enable: true
+#        isolation:
+#          thread:
+#            timeoutInMilliseconds: 1000
+# default hystrix timeout =（ribbon.ConnectTimeout + ribbon.ReadTimeout）*（ribbon.MaxAutoRetries + 1）*（ribbon.MaxAutoRetriesNextServer + 1）
+
+ribbon:
+  ConnectTimeout: 1000
+  ReadTimeout: 10500
+#  对当前实例的重试次数
+  MaxAutoRetries: 3
+#  切换实例的重试次数
+  MaxAutoRetriesNextServer: 1
+#  对所有的操作都进行重试(设置为true时，需要额外注意请求的幂等性)
+  OkToRetryOnAllOperations: true
+
+zuul:
+#  开启zuul重试
+  retryable: true
+```
 
