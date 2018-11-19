@@ -1,17 +1,17 @@
-# Based on spring cloud microservice architecture
+# 基于spring cloud微服务架构
 ![spring-cloud-framework](https://github.com/efengx/repository/blob/master/img/diagram-distributed-systems.svg)
 
 * API Gateway(cloud-server-zuul)
-API使用者（浏览器，设备，其他API）的单一入口点及路由
+API使用者（浏览器，设备，其他API）的单一入口点及路由。与各种Netflix OSS组件集成(Eureka, Hystrix, Zuul, Archaius)
+
+* Service registry(cloud-server-eureka)
+一个动态目录，支持客户端负载平衡和智能路由
 
 * Configuration Server(cloud-server-config)
 由git存储库支持的集中式外部配置管理。配置自愿直接映射到Spring, Environment 如果需要，可以由非Spring应用程序使用。
 
 * OAuth2(cloud-server-security)
 支持单点登录，令牌中继和令牌交换
-
-* Service registry(cloud-server-eureka)
-一个动态目录，支持客户端负载平衡和智能路由
 
 * Distributed Tracing
 分布式系统的自动化应用程序检测和操作可见性
@@ -21,3 +21,11 @@ API使用者（浏览器，设备，其他API）的单一入口点及路由
 
 * Circuit Breaker(Turbine,hystrix.stream)
 控制器具有监控仪表板的容错功能
+
+
+# Spring CLoud Netflix特征
+服务发现(Eureka): 注册Eureka实例，客户端可以使用Spring管理的bean实例
+短路器: Hystrix客户端可以使用简单的注释驱动方法装饰器构建
+声明性REST客户端: Feign创建使用JAX-RS或Spring MVC注释修饰的接口的动态实现
+客户端负载均衡器: Ribbon
+路由器和过滤器：Zuul过滤器的自动注册，以及反向代理创建的配置方法的简单约定 
