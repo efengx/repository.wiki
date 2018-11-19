@@ -22,6 +22,9 @@ API使用者（浏览器，设备，其他API）的单一入口点及路由。�
 * Circuit Breaker(Turbine,hystrix.stream)
 控制器具有监控仪表板的容错功能
 
+# Spring Cloud Config配置
+[config](http://cloud.spring.io/spring-cloud-static/spring-cloud-config/2.1.0.M2/single/spring-cloud-config.html)  
+
 
 # Spring Cloud Netflix特征
 * 服务发现(Eureka): 注册Eureka实例，客户端可以使用Spring管理的bean实例
