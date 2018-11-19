@@ -23,9 +23,9 @@ API使用者（浏览器，设备，其他API）的单一入口点及路由。�
 控制器具有监控仪表板的容错功能
 
 
-# Spring CLoud Netflix特征
-服务发现(Eureka): 注册Eureka实例，客户端可以使用Spring管理的bean实例
-短路器: Hystrix客户端可以使用简单的注释驱动方法装饰器构建
-声明性REST客户端: Feign创建使用JAX-RS或Spring MVC注释修饰的接口的动态实现
-客户端负载均衡器: Ribbon
-路由器和过滤器：Zuul过滤器的自动注册，以及反向代理创建的配置方法的简单约定 
+# Spring Cloud Netflix特征
+* 服务发现(Eureka): 注册Eureka实例，客户端可以使用Spring管理的bean实例
+* 短路器: Hystrix客户端可以使用简单的注释驱动方法装饰器构建
+* 声明性REST客户端: Feign创建使用JAX-RS或Spring MVC注释修饰的接口的动态实现
+* 客户端负载均衡器: Ribbon
+* 路由器和过滤器：Zuul过滤器的自动注册，以及反向代理创建的配置方法的简单约定 
