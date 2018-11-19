@@ -26,7 +26,8 @@ API使用者（浏览器，设备，其他API）的单一入口点及路由。�
 [config](http://cloud.spring.io/spring-cloud-static/spring-cloud-config/2.1.0.M2/single/spring-cloud-config.html)  
 
 
-# Spring Cloud Netflix特征
+# Spring Cloud Netflix
+[Netflix](https://cloud.spring.io/spring-cloud-netflix/single/spring-cloud-netflix.html)  
 * 服务发现(Eureka): 注册Eureka实例，客户端可以使用Spring管理的bean实例
 * 短路器: Hystrix客户端可以使用简单的注释驱动方法装饰器构建
 * 声明性REST客户端: Feign创建使用JAX-RS或Spring MVC注释修饰的接口的动态实现
