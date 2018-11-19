@@ -64,5 +64,6 @@ zuul:
   retryable: true
 ```
 
-# Spring Cloud Sleuth [监控](https://spring.io/projects/spring-cloud-sleuth)
+# Spring Cloud Sleuth
+[sleuth](https://cloud.spring.io/spring-cloud-sleuth/single/spring-cloud-sleuth.html)
 Spring Cloud Sleuth为Spring Cloud实施分布式跟踪解决方案，大量借用Dapper，Zipkin和HTrace。对于大多数用户来说，侦探应该是隐形的，并且所有与外部系统的交互都应该自动进行检测。您可以简单地在日志中捕获数据，也可以将数据发送到远程收集器服务。
