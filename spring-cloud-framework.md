@@ -72,3 +72,40 @@ zuul:
 [sleuth](https://cloud.spring.io/spring-cloud-sleuth/single/spring-cloud-sleuth.html)  
 ![Trace](https://github.com/efengx/repository/blob/master/img/trace-id.png)
 Spring Cloud Sleuth为Spring Cloud实施分布式跟踪解决方案，大量借用Dapper，Zipkin和HTrace。对于大多数用户来说，侦探应该是隐形的，并且所有与外部系统的交互都应该自动进行检测。您可以简单地在日志中捕获数据，也可以将数据发送到远程收集器服务。
+
+# Spring Cloud feign
+在fallback中接收异常信息,继承FallbackFactory接口
+```java
+@FeignClient(
+        name = "cloud-server-security",
+        path = "/login",
+        fallbackFactory = SecurityHystrix.class
+)
+public interface SecurityService {
+
+    @GetMapping("/auth/user")
+    JwtUser getUser();
+
+}
+
+@Slf4j
+@Component
+public class SecurityHystrix implements FallbackFactory<SecurityService> {
+
+    @Override
+    public SecurityService create(Throwable cause) {
+        String msg = cause == null ? "":cause.getMessage();
+        if (!StringUtils.isEmpty(msg)) {
+            log.error(msg);
+        }
+
+        return new SecurityService () {
+            @Override
+            public JwtUser getUser() {
+                System.out.println(msg);
+                return null;
+            }
+        };
+    }
+}
+```
