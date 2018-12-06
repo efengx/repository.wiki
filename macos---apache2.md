@@ -7,6 +7,10 @@ sudo vim /etc/apache2/httpd.conf
 sudo /usr/sbin/apachectl -k restart
 sudo /usr/sbin/apachectl stop
 sudo /usr/sbin/apachectl start
+AND
+sudo apachectl stop
+sudo apachectl start
+sudo apachectl -k restart
 ```
 
 ### 查看 apache 版本
