@@ -1,10 +1,15 @@
 ### apache 配置文件路径
-```bush
+```bash
 sudo vim /etc/apache2/httpd.conf
 ```
 ### 重启apache
-```bush
+```bash
 sudo /usr/sbin/apachectl -k restart
 sudo /usr/sbin/apachectl stop
 sudo /usr/sbin/apachectl start
+```
+
+### 查看 apache 版本
+```bash
+sudo apachectl -v
 ```
