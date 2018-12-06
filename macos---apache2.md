@@ -17,3 +17,8 @@ sudo apachectl -k restart
 ```bash
 sudo apachectl -v
 ```
+
+### 检查 apache 配置文件
+```bash
+sudo apachectl configtest
+```
