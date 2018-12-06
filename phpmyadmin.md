@@ -29,8 +29,3 @@ for($i=1;$i<=count($hosts);$i++){
 	$cfg['Servers'][$i]['bs_temp_log_threshold'] = '32M';
 }
 ```
-
-- 修改phpMyAdmin目录下的 /libraries/config.default.php
-```text
-$cfg['AllowArbitraryServer'] = true;
-```
