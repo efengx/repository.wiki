@@ -61,7 +61,7 @@ ribbon:
 #  切换实例的重试次数
   MaxAutoRetriesNextServer: 1
 #  对所有的操作都进行重试(设置为true时，需要额外注意请求的幂等性)
-  OkToRetryOnAllOperations: true
+  OkToRetryOnAllOperations: false
 
 zuul:
 #  开启zuul重试
