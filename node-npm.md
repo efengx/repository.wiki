@@ -11,8 +11,14 @@
 
 # reset
 ```bash
-rm -fr node_modules
-rm -fr package-lock.json
-npm cache clean --force
-npm install
+% rm -fr node_modules
+% rm -fr package-lock.json
+% npm cache clean --force
+% npm install
+```
+
+# update
+```bash
+% npm outdated
+% npm -g outdated
 ```
