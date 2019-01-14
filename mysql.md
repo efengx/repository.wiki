@@ -11,4 +11,5 @@ mysql -u root -p
 ALTER USER root IDENTIFIED WITH mysql_native_password BY 'PASSWORD';
 ALTER USER 'root'@'localhost' IDENTIFIED BY 'NewPassword';
 flush privileges;
+exit;
 ```
