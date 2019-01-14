@@ -31,3 +31,9 @@
 % brew cleanup
 % brew cleanup mysql
 ```
+
+# 二进制安装卸载
+```bash
+% brew cask install google-chrome
+% brew cask uninstall google-chrome
+```
