@@ -25,6 +25,10 @@
 
 # npm 代理配置
 ```bash
-% npm config set proxy http://server:port
-% npm config set https-proxy http://server:port
+% npm config set proxy http://server:port [--global]
+% npm config set https-proxy http://server:port [--global]
+
+% npm config list 
+% npm config edit
+% npm config delete proxy
 ```
