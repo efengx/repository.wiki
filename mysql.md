@@ -2,6 +2,8 @@
 ```bash
 mysql.server start
 mysql.server stop
+# 提供配置向导
+mysql_secure_installation
 ```
 
 # 重置密码
