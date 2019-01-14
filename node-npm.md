@@ -4,9 +4,9 @@
 % node -v
 % npm -v
 
-% npm list
-% npm list -g
-% npm list cnpm
+% npm ls
+% npm ls -g
+% npm ls cnpm
 ```
 
 # reset
