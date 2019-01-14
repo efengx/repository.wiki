@@ -1,3 +1,9 @@
+# brew mysql 启动
+```bash
+mysql.server start
+mysql.server stop
+```
+
 # 重置密码
 ```bash
 mysql -u root -p
@@ -5,7 +11,7 @@ mysql -u root -p
 > quit;
 ```
 
-# mysql 8.0 + phpmyadmin
+# mysql 8.0 + phpmyadmin 密码设置
 ```bash
 mysql -u root -p
 ALTER USER root IDENTIFIED WITH mysql_native_password BY 'NewPassword';
