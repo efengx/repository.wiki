@@ -1,5 +1,5 @@
 # 查看
-```bush
+###
 # 搜索
 % brew search mysql
 # 查看包信息(版本，依赖，安装事项)
@@ -8,7 +8,7 @@
 % brew list
 # 查看 brew 帮助
 % brew -help
-```
+###
 
 # 安装/卸载/升级
 ```bash
