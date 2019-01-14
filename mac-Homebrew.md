@@ -10,7 +10,24 @@
 % brew -help
 ```
 
-# 安装/卸载
+# 安装/卸载/升级
 ```bash
 # 安装
+% brew install mysql
+# 卸载
+% brew uninstall mysql
+# 升级全部
+% brew upgrade
+# 升级指定
+% brew upgrade mysql
+```
+
+# 清理
+```bash
+# 查看需要清理
+% brew outdated
+% brew outdated mysql
+# 清理
+% brew cleanup
+% brew cleanup mysql
 ```
