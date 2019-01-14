@@ -27,6 +27,8 @@
 ```bash
 % npm config set proxy http://server:port [--global]
 % npm config set https-proxy http://server:port [--global]
+# optional
+% npm config set registry=http://registry.npmjs.org
 
 % npm config list 
 % npm config edit
