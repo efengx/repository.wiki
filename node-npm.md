@@ -22,3 +22,9 @@
 % npm outdated
 % npm -g outdated
 ```
+
+# npm 代理配置
+```bash
+% npm config set proxy http://server:port
+% npm config set https-proxy http://server:port
+```
