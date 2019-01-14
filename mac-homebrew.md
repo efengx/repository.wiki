@@ -37,3 +37,15 @@
 % brew cask install google-chrome
 % brew cask uninstall google-chrome
 ```
+
+# nvm 安装 node
+```bash
+# 列出所有远程版本
+% nvm ls-remote
+# 列出所有的安装版本
+% nvm ls 
+% nvm install 8
+% nvm use v8.15.0
+# 显示当前版本
+% nvm current
+```
