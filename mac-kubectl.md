@@ -25,3 +25,8 @@
 # 设置当前集群为 minikube 
 % kubectl config use-context minikube
 ```
+
+# 删除
+```bash
+% kubectl delete po [name] --namespace=[namespace]
+```
