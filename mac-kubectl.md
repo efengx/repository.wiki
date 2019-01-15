@@ -1,3 +1,10 @@
+# create
+```bash
+# 创建命名空间
+% kubectl create namespace my-namespace
+% kubectl create -f {path} --namespace=my-namespace
+```
+
 # using
 ```bash
 # 查看所有的命名空间
