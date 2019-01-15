@@ -1,4 +1,10 @@
-# 启动
+# setup
 ```bash
+% brew list
+% brew cask install minikube
+```
 
+# using
+```bash
+minikube start
 ```
