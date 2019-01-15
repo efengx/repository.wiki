@@ -6,5 +6,5 @@
 
 # using
 ```bash
-minikube start
+minikube start --vm-driver=virtualbox
 ```
