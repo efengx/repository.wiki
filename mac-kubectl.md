@@ -2,7 +2,7 @@
 ```bash
 # 创建命名空间
 % kubectl create namespace my-namespace
-% kubectl create -f {path} --namespace=my-namespace
+% kubectl create [-f] {path} --namespace=my-namespace
 ```
 
 # using
@@ -29,6 +29,7 @@
 # delete
 ```bash
 % kubectl delete po [name] --namespace=[namespace]
+% kubectl delete namespace [namespace]
 ```
 
 # find
