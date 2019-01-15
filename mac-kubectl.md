@@ -15,4 +15,6 @@
 
 # 查看可访问集群列表
 % kubectl config get-contexts
+# 设置当前集群为 minikube 
+% kubectl config use-context minikube
 ```
