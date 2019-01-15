@@ -34,5 +34,7 @@
 
 # find
 ```bash
+% kubectl get po
+% kubectl get namespace
 % kubectl get secrets --namespace=[namespace]
 ```
