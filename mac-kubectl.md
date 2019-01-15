@@ -26,7 +26,12 @@
 % kubectl config use-context minikube
 ```
 
-# 删除
+# delete
 ```bash
 % kubectl delete po [name] --namespace=[namespace]
+```
+
+# find
+```bash
+% kubectl get secrets --namespace=[namespace]
 ```
