@@ -2,6 +2,8 @@
 ```bash
 % brew list
 % brew cask install minikube
+# 中国区安装 minikube
+% curl -Lo minikube http://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v0.25.2/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
 
 # using
@@ -12,10 +14,5 @@
 # 查看日志
 % minikube logs
 
-% minikube start --vm-driver=virtualbox --docker-env HTTP_PROXY=http://192.168.1.102:1087 --docker-env http://192.168.1.102:1087
-
-# 启动集群后，还要再特别忽略集群节点的代理
-% export no_proxy=192.168.99.100
-% export no_proxy=$no_proxy,$(minikube ip)
-% export NO_PROXY=$no_proxy,$(minikube ip)
+% minikube start --vm-driver=virtualbox
 ```
