@@ -6,5 +6,10 @@
 
 # using
 ```bash
-minikube start --vm-driver=virtualbox
+% minikube start --vm-driver=virtualbox
+% minikube stop
+% minikube delete
+% minikube dashboard
+# 查看日志
+% minikube logs
 ```
