@@ -23,7 +23,7 @@
 % rm -rf ~/.minikube
 ```
 
-# minikube 配置阿里云镜像
+# minikube docker 配置阿里云镜像加速
 [minikube ssh 中配置阿里云镜像加速](https://cr.console.aliyun.com/cn-zhangjiakou/repositories)
 ```bash
 % minikube ssh
