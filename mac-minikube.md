@@ -8,10 +8,7 @@
 
 # using
 ```bash
-# 配置中国区镜像
-% minikube start --registry-mirror=https://registry.docker-cn.com
-# minikube 配置代理
-% minikube start --docker-env HTTP_PROXY=http://192.168.1.102:1087 --docker-env HTTPS_PROXY=http://192.168.1.102:1087 --docker-env NO_PROXY=192.168.99.0/24
+% minikube start
 % minikube stop
 % minikube dashboard
 # 查看日志
@@ -27,6 +24,7 @@
 ```
 
 # minikube 配置阿里云镜像
+[minikube ssh 中配置阿里云镜像加速](https://cr.console.aliyun.com/cn-zhangjiakou/repositories)
 ```bash
 % minikube ssh
 % minikube stop
