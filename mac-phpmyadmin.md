@@ -34,7 +34,7 @@ for($i=1;$i<=count($hosts);$i++){
 - 修改 config.inc.php，有的版本可能只有config.sample.inc.php，可以复制一份重命名为 config.inc.php
 ```hash
 $cfg['UploadDir'] = 'ImportFile';
-# 修改超时时间
-$cfg['ExecTimeLimit'] = 3600;
+# 修改超时时间 0 为不限制，默认为300秒
+$cfg['ExecTimeLimit'] = 0;
 ```
 - 在phpMyAdmin 下新建立一个目录名称为 ImportFile，并将 SQL文件放到这个目录
