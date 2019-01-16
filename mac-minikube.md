@@ -13,6 +13,8 @@
 % minikube dashboard
 # 查看日志
 % minikube logs
+# 查看状态
+% minikube status
 ```
 
 # delete
@@ -22,7 +24,6 @@
 ```
 
 # minikube 配置阿里云镜像
-[配置阿里云镜像-阿里云容器镜像服务](https://cr.console.aliyun.com/cn-zhangjiakou/repositories)
 ```bash
 % minikube ssh
 % minikube stop
