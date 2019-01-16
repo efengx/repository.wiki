@@ -1,4 +1,4 @@
-### 配置多数据库
+# 配置多数据库
 - 修改config.inc.php文件，找到 First server 注释部分，将其修改为以下内容
 ```php
 $hosts = array(
