@@ -17,6 +17,8 @@
 % kubectl get po --namespace=[namespace]
 % kubectl get namespace
 % kubectl get secrets --namespace=[namespace]
+# 查看集群
+% kubectl cluster-info
 ```
 
 # using
