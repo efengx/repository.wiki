@@ -27,6 +27,4 @@
 [minikube ssh 中配置阿里云镜像加速](https://cr.console.aliyun.com/cn-zhangjiakou/repositories)
 ```bash
 % minikube ssh
-% minikube stop
-% minikube start
 ```
