@@ -8,7 +8,7 @@
 
 # using
 ```bash
-% minikube start --vm-driver=virtualbox
+% minikube start --registry-mirror=https://registry.docker-cn.com
 % minikube stop
 % minikube dashboard
 # 查看日志
