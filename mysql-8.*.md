@@ -16,8 +16,7 @@
 # mysql 8.0 + phpmyadmin 密码设置
 ```bash
 % mysql -u root -p
-> ALTER USER root IDENTIFIED WITH mysql_native_password BY 'NewPassword';
-> ALTER USER 'root'@'localhost' IDENTIFIED BY 'NewPassword';
+> ALTER USER 'root' IDENTIFIED WITH mysql_native_password BY 'password'
 > flush privileges;
 > exit;
 ```
