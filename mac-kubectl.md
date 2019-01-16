@@ -34,3 +34,8 @@
 # 设置当前 kubectl 集群为 minikube 
 % kubectl config use-context minikube
 ```
+
+# apply
+```bash
+% kubectl apply -f [file] --namespace=[namespace]
+```
