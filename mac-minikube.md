@@ -21,7 +21,7 @@
 % rm -rf ~/.minikube
 ```
 
-# minikube 配置国内的镜像
+# minikube 配置阿里云镜像
 [配置阿里云镜像-阿里云容器镜像服务](https://cr.console.aliyun.com/cn-zhangjiakou/repositories)
 ```bash
 % minikube ssh
