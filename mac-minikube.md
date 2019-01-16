@@ -9,6 +9,8 @@
 # using
 ```bash
 % minikube start --registry-mirror=https://registry.docker-cn.com
+# minikube 配置代理
+% minikube start --docker-env HTTP_PROXY=http://192.168.1.102:1087 --docker-env HTTPS_PROXY=http://192.168.1.102:1087 --docker-env NO_PROXY=192.168.99.0/24
 % minikube stop
 % minikube dashboard
 # 查看日志
