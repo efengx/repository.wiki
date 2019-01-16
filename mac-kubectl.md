@@ -33,6 +33,8 @@
 % kubectl config get-contexts
 # 设置当前 kubectl 集群为 minikube 
 % kubectl config use-context minikube
+# 进入容器
+% kubectl exec -it [name] -- /bin/bash
 ```
 
 # apply
