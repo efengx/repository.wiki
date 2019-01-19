@@ -13,7 +13,6 @@
 
 # find
 ```bash
-% kubectl get po --all-namespaces
 % kubectl get po --namespace=[namespace]
 % kubectl get namespace
 % kubectl get secrets --namespace=[namespace]
@@ -44,6 +43,7 @@
 
 # 常用
 ```bush
+% kubectl get po --all-namespaces
 % kubectl get services kubernetes-dashboard -n kube-system
 % kubectl get nodes
 % kubectl config view --flatten
