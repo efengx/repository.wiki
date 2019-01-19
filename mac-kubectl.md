@@ -47,4 +47,6 @@
 % kubectl get services kubernetes-dashboard -n kube-system
 % kubectl get nodes
 % kubectl config view --flatten
+# 查询pod信息
+% kubectl describe --namespace=kube-system pod kubernetes-dashboard-7b7c7bd496-x6rjk
 ```
