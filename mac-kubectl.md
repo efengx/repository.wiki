@@ -41,3 +41,9 @@
 ```bash
 % kubectl apply -f [file] --namespace=[namespace]
 ```
+
+# 常用
+```bush
+% kubectl get services kubernetes-dashboard -n kube-system
+% kubectl get nodes
+```
