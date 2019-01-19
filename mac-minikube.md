@@ -11,6 +11,7 @@
 % minikube start
 % minikube stop
 % minikube dashboard
+% minikube dashboard --url
 # 查看日志
 % minikube logs
 # 查看状态
