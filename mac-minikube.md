@@ -34,3 +34,9 @@
 ```bash
 % minikube start --registry-mirror=https://registry.docker-cn.com --vm-driver=none
 ```
+
+# 在阿里云ECS中安装minikube(在Ubuntu中成功安装。在Centos中安装成功，但是外部机器无法访问等于没用)
+## 参考资料
+[安装docker-ce](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
+[在阿里云中拉去minikube镜像](https://yq.aliyun.com/articles/221687)
+[ubuntu 安装 minikube](http://blog.51cto.com/wangpengtai/2131892)
