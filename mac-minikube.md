@@ -29,3 +29,8 @@
 ```bash
 % minikube ssh
 ```
+
+# 在linux中安装minikube
+```bash
+% minikube start --registry-mirror=https://registry.docker-cn.com --vm-driver=none
+```
