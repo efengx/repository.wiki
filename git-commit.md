@@ -104,3 +104,9 @@ git stash save '描述信息'
 # 将远程分支合并到当前本地分支
 git pull origin 远程分支:本地分支
 ```
+
+### 自动构建
+```bush
+# 给本地代码设置版本发布到远端服务器
+% git tag -a release-v1.1.0 -m "Update ...."
+```
