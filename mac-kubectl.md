@@ -46,4 +46,5 @@
 ```bush
 % kubectl get services kubernetes-dashboard -n kube-system
 % kubectl get nodes
+% kubectl config view --flatten
 ```
