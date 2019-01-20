@@ -110,3 +110,14 @@ git pull origin 远程分支:本地分支
 # 给本地代码设置版本发布到远端服务器
 % git tag -a release-v1.1.0 -m "Update ...."
 ```
+
+# 常见问题
+- 阿里云ubuntu
+```bash
+fatal: unable to access 'https://github.com/efengx/spring-cloud.git/': Could not resolve host: github.com
+
+# 解决方法：
+% sudo vim /etc/resolv.conf
+- 在文件末尾添加以下内容
+> nameserver 8.8.8.8
+```
