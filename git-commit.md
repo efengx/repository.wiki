@@ -112,7 +112,7 @@ git pull origin 远程分支:本地分支
 ```
 
 # 常见问题
-- 阿里云ubuntu
+- 阿里云 ubunt 无法解析github.com
 ```bash
 fatal: unable to access 'https://github.com/efengx/spring-cloud.git/': Could not resolve host: github.com
 
