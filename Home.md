@@ -1,1 +1,5 @@
-Welcome to the repository wiki!
+# 手动配置DNS
+```bash
+% 114.114.114.114
+% 8.8.8.8
+```
