@@ -27,5 +27,8 @@ docker exec -it [container id] /bin/bash
 % docker run -n nginx -p 18080:80
 # 查看容器内容
 % docker exec -i -t  nginx /bin/bash
+# nginx 网站目录 /usr/share/nginx/html
+# nginx 主配置文件目录 /etc/nginx/nginx.conf
+# nginx 其他配置文件目录 /etc/nginx/conf.d/*.conf
 ```
 
