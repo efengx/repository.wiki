@@ -32,6 +32,6 @@ docker exec -it [container id] /bin/bash
 # nginx 其他配置文件目录 /etc/nginx/conf.d/*.conf
 
 # 执行dockerfile文件
-% docker build mynginx:v1.0
+% docker build .
 ```
 
