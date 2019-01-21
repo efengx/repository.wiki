@@ -21,3 +21,11 @@ docker exec -it [container id] /bin/bash
 % docker rmi $(docker images -q)
 ```
 
+# 编辑容器
+```bash
+#  创建nginx容器
+% docker run -n nginx -p 18080:80
+# 查看容器内容
+% docker exec -i -t  nginx /bin/bash
+```
+
