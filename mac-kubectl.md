@@ -2,20 +2,20 @@
 ```bash
 # 创建命名空间
 % kubectl create namespace my-namespace
-% kubectl create [-f] {path} --namespace=my-namespace
+% kubectl create [-f] {path} -n my-namespace
 ```
 
 # delete
 ```bash
-% kubectl delete po [name] --namespace=[namespace]
+% kubectl delete po [name] -n [namespace]
 % kubectl delete namespace [namespace]
 ```
 
 # find
 ```bash
-% kubectl get po --namespace=[namespace]
+% kubectl get po -n [namespace]
 % kubectl get namespace
-% kubectl get secrets --namespace=[namespace]
+% kubectl get secrets -n [namespace]
 # 查看集群
 % kubectl cluster-info
 ```
@@ -26,19 +26,19 @@
 % kubectl create -f [./spring-cloud-config.yaml]
 
 # 查看pods日志流
-% kubectl logs -f [spring-cloud-demo-xxx] --namespace=[test-spring-cloud]
+% kubectl logs -f [spring-cloud-demo-xxx] -n [test-spring-cloud]
 
 # 查看可访问集群列表
 % kubectl config get-contexts
 # 设置当前 kubectl 集群为 minikube 
 % kubectl config use-context minikube
 # 进入容器
-% kubectl exec -it [name] --namespace=[namespace] -- /bin/bash
+% kubectl exec -it [name] -n [namespace] -- /bin/bash
 ```
 
 # apply
 ```bash
-% kubectl apply -f [file] --namespace=[namespace]
+% kubectl apply -f [file] -n [namespace]
 ```
 
 # 常用
@@ -48,5 +48,5 @@
 % kubectl get nodes
 % kubectl config view --flatten
 # 查询pod信息
-% kubectl describe --namespace=kube-system pod kubernetes-dashboard-7b7c7bd496-x6rjk
+% kubectl describe -n kube-system pod kubernetes-dashboard-7b7c7bd496-x6rjk
 ```
