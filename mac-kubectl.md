@@ -50,3 +50,8 @@
 # 查询pod信息
 % kubectl describe -n kube-system pod kubernetes-dashboard-7b7c7bd496-x6rjk
 ```
+
+# 进入pods
+```bash
+kubectl exec -ti <your-pod-name> -n <your-namespace>  -- /bin/sh
+```
