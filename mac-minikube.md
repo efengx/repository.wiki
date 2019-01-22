@@ -45,6 +45,6 @@
 
 # 修改minikube 可用端口
 ```bash
-% minikube start --extra-config=apiserver.ServiceNodePortRange=1-50000
+% minikube start --extra-config=apiserver.ServiceNodePortRange=1-32768
 % minikube logs | grep ServiceNodePortRange
 ```
