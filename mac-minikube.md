@@ -42,3 +42,9 @@
 [安装docker-ce](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
 [在阿里云中拉去minikube镜像](https://yq.aliyun.com/articles/221687)
 [ubuntu 安装 minikube](http://blog.51cto.com/wangpengtai/2131892)
+
+# 修改minikube 可用端口
+```bash
+% minikube start --extra-config=apiserver.GenericServerRunOptions.ServiceNodePortRange=1000-10000
+% minikube logs | grep ServiceNodePortRange
+```
