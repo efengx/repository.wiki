@@ -48,3 +48,6 @@
 % minikube start --extra-config=apiserver.ServiceNodePortRange=1-32768
 % minikube logs | grep ServiceNodePortRange
 ```
+
+# minikube 集成 Heapster
+[参考资料](https://blog.csdn.net/wangshuminjava/article/details/81222384)
