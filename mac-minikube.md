@@ -50,4 +50,22 @@
 ```
 
 # minikube 集成 Heapster
-[参考资料](https://blog.csdn.net/wangshuminjava/article/details/81222384)
+[参考资料](https://cloud.tencent.com/developer/article/1010584)
+```bash
+# 下载安装文件
+% git clone https://github.com/kubernetes/heapster.git
+% ls -l heapster/deploy/kube-config/influxdb/
+# 修改以上目录中grafana.yaml, heapster.yaml, influxdb.yaml文件的依赖镜像如下：
+> gcr.io/google_containers/heapster-amd64:v1.4.0
+> gcr.io/google_containers/heapster-influxdb-amd64:v1.3.3
+> gcr.io/google_containers/heapster-grafana-amd64:v4.4.3
+替换为:
+> wanghkkk/heapster-amd64-v1.4.0:v1.4.0
+> wanghkkk/heapster-influxdb-amd64-v1.3.3:v1.3.3
+> wanghkkk/heapster-grafana-amd64-v4.4.3:v4.4.3
+
+# 执行脚本
+% kubectl create -f heapster/deploy/kube-config/influxdb/
+% kubectl get pods -n kube-system
+(需要等待一段时间收集数据后，才会在 Dashboard 中显示) 
+```
