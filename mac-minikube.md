@@ -50,7 +50,6 @@
 ```
 
 # minikube 集成 Heapster
-[参考资料](https://cloud.tencent.com/developer/article/1010584)
 ```bash
 # 下载安装文件
 % git clone https://github.com/kubernetes/heapster.git
