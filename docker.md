@@ -35,3 +35,10 @@ docker exec -it [container id] /bin/bash
 % docker build -t mynginx:v1.0 .
 ```
 
+# 文件复制
+```bash
+# 将容器文件复制到当前目录
+% docker cp [OPTIONS] CONTAINER:SRC_PATH DEST_PATH|-
+# 将当前目录文件复制到容器
+% docker cp [OPTIONS] SRC_PATH|- CONTAINER:DEST_PATH
+```
