@@ -56,7 +56,11 @@
 kubectl exec -ti <your-pod-name> -n <your-namespace>  -- /bin/sh
 ```
 
-# 查看 ingress
+# minikube ingress
 ```bash
+# minikube默认安装了ingress但是需要手动开启
+% minikube addons enable ingress
+% kubectl get pods -n kube-system
+
 % kubectl get ing -n epihero-system
 ```
