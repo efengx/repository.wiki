@@ -55,3 +55,8 @@
 ```bash
 kubectl exec -ti <your-pod-name> -n <your-namespace>  -- /bin/sh
 ```
+
+# 查看 ingress
+```bash
+% kubectl get ingress --all-namespaces
+```
