@@ -53,7 +53,12 @@
 
 # 进入pods
 ```bash
-kubectl exec -ti <your-pod-name> -n <your-namespace>  -- /bin/sh
+% kubectl exec -ti <your-pod-name> -n <your-namespace>  -- /bin/sh
+```
+
+# 代理访问 k8s api
+```bash
+% kubectl proxy --port=18080 &
 ```
 
 # minikube ingress
