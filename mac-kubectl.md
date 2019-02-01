@@ -61,6 +61,12 @@
 % kubectl proxy --port=18080 &
 ```
 
+# rbac 操作
+```bash
+% kubectl describe clusterrolebindings
+% kubectl describe roles
+```
+
 # minikube ingress
 ```bash
 # minikube默认安装了ingress但是需要手动开启
