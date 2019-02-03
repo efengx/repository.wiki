@@ -113,6 +113,14 @@ git pull origin 远程分支:本地分支
 % git tag -a release-v1.1.0 -m "Update ...."
 ```
 
+### 自动清理 git 历史记录
+```bash
+% git gc --auto
+# 查看大小
+% du -hs .git/objects
+```
+
+
 # 常见问题
 - 阿里云 ubunt 无法解析github.com
 ```bash
