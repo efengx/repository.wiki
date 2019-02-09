@@ -27,7 +27,7 @@
 % sudo chown root /usr/local/Cellar/mtr/0.92/sbin/mtr
 % sudo chmod u+s /usr/local/Cellar/mtr/0.92/sbin/mtr
 # 修改 path 路径
-% echo 'export PATH=/usr/local/sbin' >> ~/.zshrc
+% echo 'export PATH=$PATH:/usr/local/sbin' >> ~/.zshrc
 % source ~/.zshrc
 # 使用
 % mtr -rw baidu.com
