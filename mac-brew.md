@@ -29,6 +29,9 @@
 # 修改 path 路径
 % echo 'export PATH=$PATH:/usr/local/sbin' >> ~/.zshrc
 % source ~/.zshrc
+# 添加权限
+% sudo chown root mtr
+% sudo chmod u+s mtr
 # 使用
-% mtr -rw baidu.com
+% sudo mtr -rw baidu.com
 ```
