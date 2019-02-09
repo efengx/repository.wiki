@@ -11,3 +11,8 @@
 ```bash
 % traceroute -n -T -p [port] [ip]
 ```
+
+# 安装 shadowsocks 控制器
+```bash
+% docker run -d -p 10000:10000/tcp -p 10000:10000/udp -e SSPASSWORD=6cW07GhK4eNE silentyang/shadowsocks
+```
