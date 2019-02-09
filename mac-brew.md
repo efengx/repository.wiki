@@ -20,7 +20,7 @@
 % brew install [app]
 ```
 
-# 安装mtr网络检测命令
+# 安装 mtr 诊断路由
 ```bash
 % brew install mtr
 # 修改权限
