@@ -20,5 +20,5 @@
 
 # mtr 路由检测
 ```bash
-% sudo mtr -rw [ip]
+% sudo mtr -r -c 300 [ip]
 ```
