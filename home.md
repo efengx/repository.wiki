@@ -17,3 +17,8 @@
 # 默认加密方式 chacha20-ietf-poly1305
 % docker run -d -p 10000:10000/tcp -p 10000:10000/udp -e SSPASSWORD=6cW07GhK4eNE silentyang/shadowsocks
 ```
+
+# mtr 路由检测
+```bash
+% sudo mtr -rw [ip]
+```
