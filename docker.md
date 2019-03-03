@@ -42,3 +42,6 @@ docker exec -it [container id] /bin/bash
 # 将当前目录文件复制到容器
 % docker cp [OPTIONS] SRC_PATH|- CONTAINER:DEST_PATH
 ```
+
+# 使用阿里云镜像加速
+![输入图片说明](https://images.gitee.com/uploads/images/2019/0303/175027_79fe5241_4786961.png "87EC9C67-9492-4513-A92C-C955EBD24570.png")
