@@ -22,3 +22,8 @@
 ```bash
 % sudo mtr -r -c 300 [ip]
 ```
+
+# jenv jdk管理工具
+```bash
+% jenv versions
+```
