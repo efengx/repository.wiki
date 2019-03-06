@@ -22,19 +22,3 @@
 ```bash
 % sudo mtr -r -c 300 [ip]
 ```
-
-# jenv jdk管理工具
-```bash
-% jenv versions
-```
-
-# nvm node管理工具
-```bash
-% nvm ls
-# 列出所有包括远程服务器版本
-% nvm ls-remote
-# 显示当前版本 
-% nvm current
-# 切换到指定版本
-% nvm use <version>
-```
