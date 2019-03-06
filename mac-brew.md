@@ -39,6 +39,7 @@
 % brew search maven
 % brew info maven
 % brew install maven
+% mvn -version
 ```
 
 
