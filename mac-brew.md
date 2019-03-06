@@ -32,3 +32,11 @@
 # 使用
 % sudo mtr -rw baidu.com
 ```
+
+
+# 安装 maven
+```bash
+% brew search maven
+% brew info maven
+% brew install maven
+```
