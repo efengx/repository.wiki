@@ -131,3 +131,8 @@ fatal: unable to access 'https://github.com/efengx/spring-cloud.git/': Could not
 - 在文件末尾添加以下内容
 > nameserver 8.8.8.8
 ```
+
+# 内容
+```bash
+% yarn global add hexo-cli
+```
