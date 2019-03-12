@@ -58,3 +58,9 @@
 # 切换到指定版本
 % nvm use <version>
 ```
+
+# maven 工具
+```bash
+% brew install maven
+% mvn -v
+```
