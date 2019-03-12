@@ -5,8 +5,7 @@
 
 # 清理brew
 ```bash
-% brew cleanup -s 
-% brew cask cleanup
+% brew cleanup -s
 ```
 
 # 更换镜像
