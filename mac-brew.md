@@ -71,3 +71,10 @@
 # 切换到指定版本
 % nvm use <version>
 ```
+
+# 安装python3
+```bash
+% brew remove python3
+% brew cleanup && brew prune
+% brew install python3
+```
