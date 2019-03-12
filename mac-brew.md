@@ -41,6 +41,18 @@
 % brew install maven
 % mvn -version
 % mvn -v
+# 使用阿里云中国源
+% vim ~/.m2/settings.xml
+# 在文件中修改以下内容
+<mirrors>
+    <mirror>  
+      <id>alimaven</id>  
+      <name>aliyun maven</name>  
+      <url>http://maven.aliyun.com/nexus/content/groups/public/</url>  
+      <mirrorOf>central</mirrorOf>          
+    </mirror>
+   </mirrors>
+</mirrors>
 ```
 
 
