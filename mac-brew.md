@@ -40,6 +40,7 @@
 % brew info maven
 % brew install maven
 % mvn -version
+% mvn -v
 ```
 
 
@@ -57,10 +58,4 @@
 % nvm current
 # 切换到指定版本
 % nvm use <version>
-```
-
-# maven 工具
-```bash
-% brew install maven
-% mvn -v
 ```
