@@ -3,6 +3,12 @@
 % cd `brew --repo`
 ```
 
+# 清理brew
+```bash
+% brew cleanup -s 
+% brew cask cleanup
+```
+
 # 更换镜像
 ```bash
 % git remote set-url origin https://git.coding.net/homebrew/homebrew.git
