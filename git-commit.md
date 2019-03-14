@@ -29,6 +29,11 @@ git push origin :远程分支
 git fetch origin 远程分支:本地分支
 ```
 
+### 本地分支关联远程分支
+```text
+git branch --set-upstream-to=origin/<branch> <本地分支>
+```
+
 ### 切换本地分支
 ```text
 git checkout 本地分支
