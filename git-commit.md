@@ -125,6 +125,13 @@ git pull origin 远程分支:本地分支
 % du -hs .git/objects
 ```
 
+### 更新单个文件
+```bash
+% git log <fileName>
+% git reset <fileName_tag>
+% git checkout <fileName>
+``` 
+
 
 # 常见问题
 - 阿里云 ubunt 无法解析github.com
