@@ -69,3 +69,10 @@
 % helm package .
 % helm install --namespace epihero-system --name gitlab-runner *.tgz
 ```
+
+# 查看插件列表
+```bash
+% minikube addons list
+# 插件名称
+% minikube addons enabled <addons-name>
+```
