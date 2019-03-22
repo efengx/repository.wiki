@@ -57,6 +57,13 @@
 # 查看tiller 是否部署
 % kubectl -n kube-system get po
 
+# 重新安装tiller镜像
+% docker pull fishead/gcr.io.kubernetes-helm.tiller:v2.11.0
+% docker tag fishead/gcr.io.kubernetes-helm.tiller:v2.11.0 gcr.io/kubernetes-helm/tiller:v2.11.0
+# 编辑development配置文件, 修改 imagePullPolicy:Never
+% kubectl edit deployment tiller-deploy -n kube-system
+% helm init
+
 % helm package .
 % helm install --namespace epihero-system --name gitlab-runner *.tgz
 ```
