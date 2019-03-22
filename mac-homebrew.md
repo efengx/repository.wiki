@@ -53,4 +53,5 @@
 # 安装 helm
 ```bash
 % brew install kubernetes-helm
+% helm init
 ```
