@@ -85,6 +85,12 @@
 (需要等待一段时间收集数据后，才会在 Dashboard 中显示) 
 ```
 
+# 查看 kube pods 内容
+```bash
+% kubectl get pods -n kube-system
+% kubectl describe pod <dashboard-addon-name> -n kube-system
+```
+
 # 启动rbac
 ```bash
 % minikube start --extra-config=apiserver.authorization-mode=RBAC
