@@ -2,6 +2,7 @@
 ```bash
 % brew list
 % brew cask install minikube
+% brew install kubectl
 # 中国区安装 minikube 采用阿里云的镜像库快速安装
 % curl -Lo minikube http://kubernetes.oss-cn-hangzhou.aliyuncs.com/minikube/releases/v0.25.2/minikube-darwin-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/
 ```
