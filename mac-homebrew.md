@@ -63,6 +63,7 @@
 # 编辑development配置文件, 修改 imagePullPolicy:Never
 % kubectl edit deployment tiller-deploy -n kube-system
 # 升级tiller到当前版本
+% helm reset -f
 % helm init --service-account tiller --tiller-image gcr.io/kubernetes-helm/tiller:v2.11.0 --skip-refresh
 
 % helm package .
