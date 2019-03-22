@@ -48,7 +48,8 @@
  --docker-env HTTP_PROXY=http://192.168.0.104:1087\
  --docker-env HTTPS_PROXY=http://192.168.0.104:1087\
  --docker-env NO_PROXY=127.0.0.1/24\
- --registry-mirror=https://registry.docker-cn.com
+ --registry-mirror=https://registry.docker-cn.com\
+ --extra-config=kubelet.PodsPerCore=5
 ```
 
 # 在阿里云ECS中安装minikube
