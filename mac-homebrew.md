@@ -54,4 +54,7 @@
 ```bash
 % brew install kubernetes-helm
 % helm init
+
+% helm package .
+% helm install --namespace epihero-system --name gitlab-runner *.tgz
 ```
