@@ -58,3 +58,8 @@ EOF
 # 验证代理是否添加成功
 % systemctl show --property=Environment docker
 ```
+
+# 清理docker
+```bash
+% docker system prune -af --volumes
+```
