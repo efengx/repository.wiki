@@ -68,3 +68,9 @@
 % kubectl get pods -n kube-system
 (需要等待一段时间收集数据后，才会在 Dashboard 中显示) 
 ```
+
+# 启动rbac
+```bash
+% minikube start --extra-config=apiserver.authorization-mode=RBAC
+% kubectl create clusterrolebinding add-on-cluster-admin --clusterrole=cluster-admin --serviceaccount=kube-system:default
+```
