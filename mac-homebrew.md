@@ -49,3 +49,8 @@
 # 显示当前版本
 % nvm current
 ```
+
+# 安装 helm
+```bash
+% brew install kubernetes-helm
+```
