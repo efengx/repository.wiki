@@ -33,6 +33,7 @@
 # 在linux中安装minikube
 ```bash
 % minikube start --registry-mirror=https://registry.docker-cn.com --memory=4096 --cpus=4 --vm-driver=none
+% minikube start --bootstrapper=kubeadm --extra-config=apiserver.authorization-mode=RBAC
 ```
 
 # 在阿里云ECS中安装minikube
