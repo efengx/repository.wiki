@@ -45,3 +45,14 @@ docker exec -it [container id] /bin/bash
 
 # 使用阿里云镜像加速
 ![输入图片说明](https://images.gitee.com/uploads/images/2019/0303/175027_79fe5241_4786961.png "87EC9C67-9492-4513-A92C-C955EBD24570.png")
+
+# 给docker配置代理
+```bash
+% sudo mkdir -p /etc/systemd/system/docker.service.d
+% sudo tee /etc/systemd/system/docker.service.d/http-proxy.conf <<-'EOF'
+[Service]
+Environment="HTTP_PROXY=http://192.168.0.104:1087/" "NO_PROXY=localhost,127.0.0.1,daocloud.io"
+EOF
+% sudo systemctl daemon-reload
+% sudo systemctl restart docker
+```
