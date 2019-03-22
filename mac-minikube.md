@@ -20,6 +20,11 @@
 % minikube status
 ```
 
+# 修改默认配置
+```bash
+% minikube config set vm-driver hyperkit
+```
+
 # delete
 ```bash
 % minikube delete
