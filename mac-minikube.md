@@ -37,7 +37,6 @@
 % minikube start --registry-mirror=https://registry.docker-cn.com --vm-driver=none
 # 使用代理，开启RBAC
 % minikube start --memory=4096 --cpus=4\
- --bootstrapper=kubeadm\
  --extra-config=apiserver.authorization-mode=RBAC\
  --docker-env HTTP_PROXY=http://192.168.0.104:1087\
  --docker-env HTTPS_PROXY=http://192.168.0.104:1087\
