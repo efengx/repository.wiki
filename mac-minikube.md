@@ -9,6 +9,7 @@
 
 # using
 ```bash
+% minikube version
 % minikube start
 % minikube stop
 % minikube dashboard
