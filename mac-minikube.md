@@ -84,3 +84,5 @@
 % minikube start --extra-config=apiserver.authorization-mode=RBAC
 % kubectl create clusterrolebinding add-on-cluster-admin --clusterrole=cluster-admin --serviceaccount=kube-system:default
 ```
+
+# [delete minikube](https://gist.github.com/robinkraft/a0987b50de8b45e4bdc907d841db8f23)
