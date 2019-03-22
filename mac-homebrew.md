@@ -62,7 +62,8 @@
 % docker tag fishead/gcr.io.kubernetes-helm.tiller:v2.11.0 gcr.io/kubernetes-helm/tiller:v2.11.0
 # 编辑development配置文件, 修改 imagePullPolicy:Never
 % kubectl edit deployment tiller-deploy -n kube-system
-% helm init
+# 升级tiller到当前版本
+% helm init --upgrade
 
 % helm package .
 % helm install --namespace epihero-system --name gitlab-runner *.tgz
