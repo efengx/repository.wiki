@@ -54,6 +54,8 @@
 ```bash
 % brew install kubernetes-helm
 % helm init
+# 查看tiller 是否部署
+% kubectl -n kube-system get po
 
 % helm package .
 % helm install --namespace epihero-system --name gitlab-runner *.tgz
