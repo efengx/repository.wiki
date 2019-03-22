@@ -55,4 +55,6 @@ Environment="HTTP_PROXY=http://192.168.0.104:1087/" "NO_PROXY=localhost,127.0.0.
 EOF
 % sudo systemctl daemon-reload
 % sudo systemctl restart docker
+# 验证代理是否添加成功
+% systemctl show --property=Environment docker
 ```
