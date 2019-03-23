@@ -56,7 +56,8 @@
 ```bash
 % minikube start --registry-mirror=https://registry.docker-cn.com --vm-driver=none --memory=4096 --cpus=4
 # 使用代理，开启RBAC
-% minikube start --vm-driver hyperkit\
+% minikube start -p efengx\
+ --vm-driver hyperkit\
  --extra-config=apiserver.authorization-mode=RBAC\
  --registry-mirror=https://registry.docker-cn.com\
  --extra-config=kubelet.PodsPerCore=5\
