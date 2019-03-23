@@ -63,3 +63,8 @@ EOF
 ```bash
 % docker system prune -af --volumes
 ```
+
+# 查看docker的代理信息
+```bash
+% docker info  | grep -i proxy
+```
