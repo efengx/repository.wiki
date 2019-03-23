@@ -1,6 +1,15 @@
 # 概要
-因为GFW因素，最开始
+因为GFW因素，最开始采用阿里云修改之后的镜像进行安装。最后发现该版本功能比较欠缺，版本也无法更新。安装minikube的插件最终还是需要去找原始的镜像。
+最终还是选择翻墙去下载官方镜像进行安装。
  
+# 安装 hyperkit 轻量级驱动程序
+```bash
+% brew install docker-machine-driver-hyperkit
+# docker-machine-driver-hyperkit need root owner and uid
+% sudo chown root:wheel /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
+% sudo chmod u+s /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
+```
+
 # setup
 ```bash
 % brew list
