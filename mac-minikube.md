@@ -9,6 +9,7 @@
 % sudo chown root:wheel /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
 % sudo chmod u+s /usr/local/opt/docker-machine-driver-hyperkit/bin/docker-machine-driver-hyperkit
 ```
+[更多信息](https://github.com/kubernetes/minikube/blob/master/docs/drivers.md#hyperkit-driver)
 
 # setup
 ```bash
