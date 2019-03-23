@@ -117,4 +117,4 @@
 # [delete minikube](https://gist.github.com/robinkraft/a0987b50de8b45e4bdc907d841db8f23)
 
 # 参考资料
-1 [hyperkit](https://blog.arkey.fr/2018/06/18/minikube-with-hyperkit/)
+- [hyperkit](https://blog.arkey.fr/2018/06/18/minikube-with-hyperkit/)
