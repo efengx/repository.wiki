@@ -1,3 +1,6 @@
+# 概要
+因为GFW因素，最开始
+ 
 # setup
 ```bash
 % brew list
