@@ -72,4 +72,5 @@ EOF
 # 查看docker网络
 ```bash
 % docker network ls
+% docker network inspect bridge
 ```
