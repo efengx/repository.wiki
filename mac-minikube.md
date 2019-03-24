@@ -57,7 +57,7 @@
 % minikube start --registry-mirror=https://registry.docker-cn.com --vm-driver=none
   --vm-driver hyperkit\
 # 使用代理，开启RBAC
-% minikube start --logtostderr --v=3\
+% minikube start --logtostderr --v=0\
  --memory=4096 --cpus=4\
  --extra-config=apiserver.authorization-mode=RBAC\
  --registry-mirror=https://registry.docker-cn.com\
