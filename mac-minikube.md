@@ -117,6 +117,9 @@
 ```bash
 % minikube start --extra-config=apiserver.authorization-mode=RBAC
 % kubectl create clusterrolebinding add-on-cluster-admin --clusterrole=cluster-admin --serviceaccount=kube-system:default
+# 修复 dashboard 无法创建问题
+% kubectl create role access-secrets --verb=get,list,watch,update,create --resource=secrets
+% kubectl create rolebinding --role=access-secrets default-to-secrets --serviceaccount=kube-system:default
 ```
 
 # 查看信息
