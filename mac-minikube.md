@@ -66,6 +66,7 @@
 # 使用代理，开启RBAC
 % minikube start --logtostderr --v=0\
  --memory=4096 --cpus=4\
+ --vm-driver hyperkit\
  --extra-config=apiserver.authorization-mode=RBAC\
  --registry-mirror=https://registry.docker-cn.com\
  --docker-env NO_PROXY=localhost,127.0.0.1,192.168.99.100,192.168.99.0/24,192.168.39.0/24,192.168.64.0/24\
