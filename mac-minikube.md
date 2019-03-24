@@ -55,11 +55,10 @@
 # 在linux中安装minikube
 ```bash
 % minikube start --registry-mirror=https://registry.docker-cn.com --vm-driver=none
+  --vm-driver hyperkit\
 # 使用代理，开启RBAC
 % minikube start --logtostderr --v=3\
  --memory=4096 --cpus=4\
- --vm-driver hyperkit\
- --hyperv-virtual-switch=switch-name\
  --extra-config=apiserver.authorization-mode=RBAC\
  --registry-mirror=https://registry.docker-cn.com\
  --extra-config=kubelet.PodsPerCore=5\
