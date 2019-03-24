@@ -111,7 +111,7 @@
 # 查看 kube pods 内容
 ```bash
 % kubectl get pods -n kube-system
-% kubectl describe pod <dashboard-addon-name> -n kube-system
+% kubectl describe pod -n kube-system <dashboard-addon-name>
 ```
 
 # 启动rbac
