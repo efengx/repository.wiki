@@ -43,6 +43,7 @@
 
 # 常用
 ```bush
+% kubectl get po --all-namespaces -o wide
 % kubectl get po --all-namespaces
 % kubectl get services kubernetes-dashboard -n kube-system
 % kubectl get nodes
