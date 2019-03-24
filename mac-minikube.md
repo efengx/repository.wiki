@@ -40,6 +40,11 @@
 % minikube config set vm-driver hyperkit
 ```
 
+# 在容器内执行
+```bash
+% minikube ssh 'docker ps'
+```
+
 # delete
 ```bash
 % minikube delete
