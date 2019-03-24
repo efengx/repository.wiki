@@ -60,7 +60,7 @@
 % minikube start --logtostderr --v=0\
  --memory=4096 --cpus=4\
  --extra-config=apiserver.authorization-mode=RBAC\
- --registry-mirror=https://registry.docker-cn.com\
+ --registry-mirror=https://fmzqp0zk.mirror.aliyuncs.com\
  --extra-config=kubelet.PodsPerCore=5\
  --docker-env NO_PROXY=localhost,127.0.0.1,10.96.0.0/12,192.168.99.0/24,192.168.39.0/24,192.168.64.0/24\
  --docker-env HTTP_PROXY=http://192.168.0.104:1087\
