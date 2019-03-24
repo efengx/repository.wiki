@@ -113,6 +113,11 @@
 % kubectl create clusterrolebinding add-on-cluster-admin --clusterrole=cluster-admin --serviceaccount=kube-system:default
 ```
 
+# 查看信息
+```bash
+% kubectl cluster-info
+```
+
 # [delete minikube](https://gist.github.com/robinkraft/a0987b50de8b45e4bdc907d841db8f23)
 
 # 参考资料
