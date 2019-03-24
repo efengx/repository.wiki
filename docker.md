@@ -68,3 +68,8 @@ EOF
 ```bash
 % docker info  | grep -i proxy
 ```
+
+# 查看docker网络
+```bash
+% docker network ls
+```
