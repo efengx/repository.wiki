@@ -62,6 +62,7 @@
 % minikube start --registry-mirror=https://registry.docker-cn.com --vm-driver=none
  --extra-config=kubelet.PodsPerCore=5\
  --vm-driver hyperkit\
+ --disk-size 40G
 # 使用代理，开启RBAC
 % minikube start --logtostderr --v=0\
  --memory=4096 --cpus=4\
