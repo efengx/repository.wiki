@@ -76,3 +76,11 @@
 
 % kubectl get ing -n epihero-system
 ```
+
+# 将pod分配给指定节点
+```bash
+# 列出节点
+% kubectl get nodes
+
+
+```
