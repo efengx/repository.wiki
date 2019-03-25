@@ -49,7 +49,7 @@
 % kubectl get nodes
 % kubectl config view --flatten
 # 查询pod信息
-% kubectl describe -n kube-system pod kubernetes-dashboard-7b7c7bd496-x6rjk
+% kubectl describe -n kube-system po kubernetes-dashboard-7b7c7bd496-x6rjk
 ```
 
 # 进入pods
