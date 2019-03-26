@@ -86,7 +86,7 @@
 # 查看所有的节点标签情况
 % kubectl get -n test-public  po --output=wide
 % kubectl get po --all-namespaces -o wide
-# 查看pod的tag
+# view the tag under the po
 % kubectl get pods -n <namespaces-name> --show-labels
 # view the pod under the node
 # kubectl get pods -o wide --all-namespaces | grep <YOUR-NODE>
