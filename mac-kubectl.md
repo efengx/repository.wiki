@@ -86,4 +86,6 @@
 # 查看所有的节点标签情况
 % kubectl get -n test-public  po --output=wide
 % kubectl get po --all-namespaces -o wide
+# 查看所有的内容
+% kubectl get pods -n <namespaces-name> --show-labels
 ```
