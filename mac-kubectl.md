@@ -81,6 +81,9 @@
 ```bash
 # 列出节点
 % kubectl get nodes
-
-
+# 给节点添加tag
+% kubectl label nodes <docker-name> disktype=public
+# 查看所有的节点标签情况
+% kubectl get -n test-public  po --output=wide
+% kubectl get po --all-namespaces -o wide
 ```
