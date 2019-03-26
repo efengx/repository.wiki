@@ -88,4 +88,6 @@
 % kubectl get po --all-namespaces -o wide
 # 查看pod的tag
 % kubectl get pods -n <namespaces-name> --show-labels
+# view the pod under the node
+# kubectl get pods -o wide --all-namespaces | grep <YOUR-NODE>
 ```
