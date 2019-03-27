@@ -130,5 +130,13 @@
 
 # [delete minikube](https://gist.github.com/robinkraft/a0987b50de8b45e4bdc907d841db8f23)
 
+# 无法启动minikube
+```
+# 问题出现
+minikube start Error dialing TCP: dial tcp 192.168.64.9:22: connect: operation timed out
+# 解决方法
+% rm -rf ~/.minikube/machines/minikube/hyperkit.pid
+```
+
 # 参考资料
 - [hyperkit](https://blog.arkey.fr/2018/06/18/minikube-with-hyperkit/)
