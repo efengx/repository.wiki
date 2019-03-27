@@ -69,7 +69,7 @@
  --vm-driver hyperkit\
  --extra-config=apiserver.authorization-mode=RBAC\
  --registry-mirror=https://registry.docker-cn.com\
- --docker-env NO_PROXY=localhost,127.0.0.1,192.168.99.100,192.168.99.0/24,192.168.39.0/24,192.168.64.0/24\
+ --docker-env NO_PROXY=localhost,127.0.0.1,192.168.99.0/24,192.168.64.0/24\
  --docker-env HTTP_PROXY=http://192.168.0.104:1087\
  --docker-env HTTPS_PROXY=http://192.168.0.104:1087
 ```
