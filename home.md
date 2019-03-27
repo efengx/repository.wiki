@@ -22,3 +22,8 @@
 ```bash
 % sudo mtr -r -c 300 [ip]
 ```
+
+# 查看 mac 版本
+```bash
+% sw_vers
+```
