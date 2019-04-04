@@ -1,6 +1,4 @@
 1, kubernetes time zone is inconsistent
 ```
-% minikube ssh 'sudo cp /usr/share/zoneinfo/Asia/Shanghai /etc/localtime'
-% minikube ssh 'w'
-% date
+% minikube ssh -- docker run -it --rm --privileged --pid=host alpine nsenter -t 1 -m -u -n -i date -u $(date -u +%m%d%H%M%Y)
 ```
