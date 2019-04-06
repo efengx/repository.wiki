@@ -7,12 +7,12 @@
 ```
 
 2, chrome print delete header/footer
-```css
+```html
 <style type="text/css" media="print">
  @page 
  {
- size: auto;/* auto is the initial value */
- margin: 0mm;/* this affects the margin in the printer settings */
+   size: auto;/* auto is the initial value */
+   margin: 0mm;/* this affects the margin in the printer settings */
  }
 </style>
 ```
