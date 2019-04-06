@@ -5,3 +5,14 @@
 % minikube ssh -- sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 % minikube ssh -- sudo date -s 23:52:23
 ```
+
+2, chrome print delete header/footer
+```css
+<style type="text/css" media="print">
+ @page 
+ {
+ size: auto;/* auto is the initial value */
+ margin: 0mm;/* this affects the margin in the printer settings */
+ }
+</style>
+```
