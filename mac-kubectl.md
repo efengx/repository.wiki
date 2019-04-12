@@ -68,7 +68,7 @@
 % kubectl describe roles
 ```
 
-# 查询权限
+# 查看sa
 ```bash
 % kubectl get sa --all-namespaces
 ```
