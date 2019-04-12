@@ -68,6 +68,11 @@
 % kubectl describe roles
 ```
 
+# 查询权限
+```bash
+% kubectl get sa --all-namespaces
+```
+
 # minikube ingress
 ```bash
 # minikube默认安装了ingress但是需要手动开启
