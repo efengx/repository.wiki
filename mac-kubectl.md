@@ -8,7 +8,8 @@
 # delete
 ```bash
 % kubectl delete po [name] -n [namespace]
-% kubectl delete namespace [namespace]
+% kubectl delete namespace <kubectl get namespace>
+% kubectl delete clusterroles <kubectl get clusterroles>
 ```
 
 # find
