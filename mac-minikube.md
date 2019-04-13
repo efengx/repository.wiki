@@ -143,6 +143,11 @@ minikube start Error dialing TCP: dial tcp 192.168.64.9:22: connect: operation t
 % rm -rf ~/.minikube/machines/minikube/hyperkit.pid
 ```
 
+# minikube 服务列表
+```
+% minikube service list
+```
+
 # 使用k8s api访问集群
 ```
 % kubectl config view
