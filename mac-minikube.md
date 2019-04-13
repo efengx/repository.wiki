@@ -29,6 +29,8 @@
 % minikube dashboard --url
 # 显示列表
 % minikube addons list
+# 开启ingress
+% minikube addons enable ingress
 # 查看日志
 % minikube logs
 # 查看状态
