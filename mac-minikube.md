@@ -132,7 +132,7 @@
 
 # 更新时区
 ```base
-% minikube ssh -- ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+% minikube ssh -- sudo ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
 ```
 
 # [delete minikube](https://gist.github.com/robinkraft/a0987b50de8b45e4bdc907d841db8f23)
