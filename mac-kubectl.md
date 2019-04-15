@@ -14,6 +14,7 @@
 
 # find
 ```bash
+% kubectl get ingress
 % kubectl get po -n [namespace]
 % kubectl get namespace
 % kubectl get secrets -n [namespace]
