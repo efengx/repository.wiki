@@ -4,12 +4,8 @@
 
 # Prolem
 ### No.1
-```
-Platform kubernetes api url is blocked: Requests to the local network are not allowed
-```
-and
-```
-is blocked: Requests to the local network are not allowed
-```
+> Platform kubernetes api url is blocked: Requests to the local network are not allowed
+> is blocked: Requests to the local network are not allowed
+
 **Solution:**  
 Admin area -> Settings -> Network -> Outbound requests 
