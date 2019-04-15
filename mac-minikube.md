@@ -31,6 +31,8 @@
 % minikube addons list
 # 开启ingress
 % minikube addons enable ingress
+# 开启 metrics-server
+% minikube addons enable metrics-server 
 # 查看日志
 % minikube logs
 # 查看状态
