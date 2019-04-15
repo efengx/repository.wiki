@@ -11,5 +11,5 @@ and
 ```
 is blocked: Requests to the local network are not allowed
 ```
-- 
+**Solution**
 Admin area -> Settings -> Network -> Outbound requests 
