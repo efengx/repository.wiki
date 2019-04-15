@@ -7,6 +7,7 @@
 ```
 Platform kubernetes api url is blocked: Requests to the local network are not allowed
 ```
+and
 ```
 is blocked: Requests to the local network are not allowed
 ```
