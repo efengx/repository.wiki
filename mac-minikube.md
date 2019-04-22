@@ -78,6 +78,19 @@
  --docker-env HTTPS_PROXY=http://192.168.0.102:1087
 ```
 
+# minikube 手动添加代理配置
+```
+# 创建代理
+sudo mkdir -p /etc/systemd/system/docker.service.d
+sudo vi /etc/systemd/system/docker.service.d/http-proxy.conf
+
+[Service]
+Environment="HTTP_PROXY=http://192.168.206.71:1087" "HTTPS_PROXY=http://192.168.206.71:1087" "NO_PROXY=localhost,127.0.0.1,192.168.99.0/24,192.168.64.0/24"
+
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+```
+
 # 在阿里云ECS中安装minikube
 - 在Ubuntu中成功安装。
 
