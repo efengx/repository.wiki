@@ -9,6 +9,11 @@ docker rm [container id]
 docker exec -it [container id] /bin/bash
 ```
 
+# 查看正在下载的docker images
+```bash
+ps -ef | grep docker
+```
+
 # 批量操作
 ```bash
 # 杀掉所有正在运行的容器
