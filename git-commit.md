@@ -67,6 +67,8 @@ git push
 ### 回滚到指定分支
 ```text
 git reset --hard [version id]
+# 强行将本地代码push到指定分支
+git push -f
 # 删除本地分支（强制）
 git branch -D [branchName]
 # 删除本地分支
