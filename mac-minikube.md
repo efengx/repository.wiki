@@ -178,5 +178,10 @@ sudo rm -f /var/db/dhcpd_leases
 sudo serveradmin start dhcp
 ```
 
+# minikube 更新proxy配置
+```bash
+vi ~/.minikube/profiles/minikube/config.json
+```
+
 # 参考资料
 - [hyperkit](https://blog.arkey.fr/2018/06/18/minikube-with-hyperkit/)
