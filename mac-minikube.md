@@ -173,6 +173,7 @@ minikube start Error dialing TCP: dial tcp 192.168.64.9:22: connect: operation t
 # minikube hyperkit dhcp ip地址自动增加
 ```
 cat /var/db/dhcpd_leases
+sudo serveradmin stop dhcp
 sudo rm -f /var/db/dhcpd_leases
 sudo serveradmin start dhcp
 ```
