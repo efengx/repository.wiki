@@ -69,7 +69,7 @@
  --disk-size 40G
 # 使用代理，开启RBAC
 % minikube start --logtostderr --v=10\
- --memory=8192 --cpus=4\
+ --memory=8192 --cpus=4 --cache-images\
  --vm-driver hyperkit\
  --extra-config=apiserver.authorization-mode=RBAC\
  --registry-mirror=https://registry.docker-cn.com\
