@@ -170,6 +170,10 @@ minikube start Error dialing TCP: dial tcp 192.168.64.9:22: connect: operation t
 % kubectl config view
 ```
 
+# minikube hyperkit dhcp ip地址自动增加
+```
+cat /var/db/dhcpd_leases
+```
 
 # 参考资料
 - [hyperkit](https://blog.arkey.fr/2018/06/18/minikube-with-hyperkit/)
