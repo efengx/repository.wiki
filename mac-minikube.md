@@ -174,6 +174,7 @@ minikube start Error dialing TCP: dial tcp 192.168.64.9:22: connect: operation t
 ```
 cat /var/db/dhcpd_leases
 sudo rm -f /var/db/dhcpd_leases
+sudo serveradmin start dhcp
 ```
 
 # 参考资料
