@@ -60,6 +60,18 @@
 ```bash
 % minikube ssh
 ```
+# 在win中安装minikube
+```
+# 如果开启了Hyper-V，不支持VirtualBox方式。Docker强制依赖Hyper-V，所以最好采用Hyper-V进行安装。
+minikube start --logtostderr --v=10\
+ --memory=8192 --cpus=4 --cache-images\
+ --vm-driver hyperv\
+ --extra-config=apiserver.authorization-mode=RBAC\
+ --registry-mirror=https://registry.docker-cn.com\
+ --docker-env NO_PROXY=localhost,127.0.0.1,192.168.99.0/24,192.168.64.0/24\
+ --docker-env HTTP_PROXY=http://192.168.1.3:1087\
+ --docker-env HTTPS_PROXY=http://192.168.1.3:1087
+```
 
 # 在linux中安装minikube
 ```bash
