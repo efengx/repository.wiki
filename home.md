@@ -32,3 +32,12 @@
 ```
 zoom: 1.5
 ```
+
+# 查看系统状态
+```bash
+cat /proc/cpuinfo
+df -h
+free -m
+fdisk -l
+uname -a
+```
