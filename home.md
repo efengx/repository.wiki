@@ -41,3 +41,9 @@ free -m
 fdisk -l
 uname -a
 ```
+
+# ubuntu 常用命令
+```bash
+apt-get install p7zip-full
+7z a -tzip <file-name>.zip <file-name>/
+```
