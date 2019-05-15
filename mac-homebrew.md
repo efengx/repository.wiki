@@ -57,6 +57,10 @@ brew update
 # 显示当前版本
 % nvm current
 ```
+# 安装 kubernetes
+```bash
+brew install kubernetes-cli
+```
 
 # 安装 helm
 ```bash
