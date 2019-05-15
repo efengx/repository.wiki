@@ -1,3 +1,11 @@
+# 替换源
+```bash
+echo 'export HOMEBREW_BOTTLE_DOMAIN=https://mirrors.ustc.edu.cn/homebrew-bottles' >> ~/.bash_profile
+source ~/.bash_profile
+# 更新
+brew update
+```
+
 # 查看
 ``` bash
 # 搜索
