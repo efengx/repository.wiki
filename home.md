@@ -9,7 +9,7 @@
 
 # 探测端口
 ```bash
-% traceroute -n -T -p [port] [ip]
+traceroute -n -T -p [port] [ip]
 traceroute -n -p 22 192.1.80.39
 ```
 
