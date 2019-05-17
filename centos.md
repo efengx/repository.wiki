@@ -21,3 +21,21 @@ tar -zxvf helm-canary-linux-amd64.tar.gz
 cd linux-amd64/
 cp helm /usr/local/bin
 ```
+
+# centos 配置代理
+```bash
+# 所有用户代理
+vi ~/.bash_profile
+# 当前用户的代理
+vi /etc/profile
+# 添加以下内容
+alias proxy='export all_proxy=socks5://127.0.0.1:1086;export http_proxy=http://127.0.0.1:1087;export https_proxy=http://127.0.0.1:1087'
+alias unproxy='unset all_proxy;unset http_proxy;unset https_proxy'
+# 刷新配置文件
+source /etc/profile
+source ~/.bash_profile
+# 开启打理
+proxy
+# 关闭代理
+unproxy
+```
