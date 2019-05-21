@@ -1,7 +1,4 @@
-# 在kubernetes添加现有集群
-[gitlab配置文档](https://docs.gitlab.com/ee/user/project/clusters/index.html#security-implications)  
-[kubernetes rbac文档](https://kubernetes.io/docs/reference/access-authn-authz/rbac/#user-facing-roles)  
-
+# gitlab
 ## docker 安装 gitlab
 ```bash
 # 下载镜像
@@ -18,7 +15,12 @@ sudo docker run --detach \
   gitlab/gitlab-ce:rc
 ```
 
-# Prolem
+## 参考资料
+[docker setup gitlab](https://docs.gitlab.com/omnibus/docker/)
+[gitlab配置文档](https://docs.gitlab.com/ee/user/project/clusters/index.html#security-implications)  
+[kubernetes rbac文档](https://kubernetes.io/docs/reference/access-authn-authz/rbac/#user-facing-roles)  
+
+## Prolem
 ## No.1
 > Platform kubernetes api url is blocked: Requests to the local network are not allowed
 > is blocked: Requests to the local network are not allowed
