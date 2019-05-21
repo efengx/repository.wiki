@@ -15,6 +15,15 @@ sudo docker run --detach \
   gitlab/gitlab-ce:rc
 ```
 
+## docker 修改 ssh 端口
+```bash
+vi /etc/ssh/sshd_config
+# 修改
+port: 26
+# 重启 ssh 服务
+systemctl restart sshd
+```
+
 ## 参考资料
 [docker setup gitlab](https://docs.gitlab.com/omnibus/docker/)
 [gitlab配置文档](https://docs.gitlab.com/ee/user/project/clusters/index.html#security-implications)  
