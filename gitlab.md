@@ -6,7 +6,7 @@ docker pull gitlab/gitlab-ce:rc
 # 启动
 sudo docker run --detach \
   --hostname gitlab.example.com \
-  --publish 443:443 --publish 80:80 --publish 2222:22 \
+  --publish 443:443 --publish 8088:80 --publish 2222:22 \
   --name gitlab \
   --restart always \
   --volume /srv/gitlab/config:/etc/gitlab \
