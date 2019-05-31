@@ -5,7 +5,8 @@
 # 查看
 helm ls --tiller-namespace tiller-world
 # 删除
-helm del --tiller-namespace tiller-world gitlab-runner-1
+helm delete gitlab-runner-1 --tiller-namespace tiller-world
+helm delete mysql-1 --tiller-namespace tiller-world
 ```
 
 ## 参考资料
