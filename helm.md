@@ -9,11 +9,11 @@ helm delete mysql-1 --tiller-namespace tiller-world
 ```
 ### 权限
 ```bash
-# 创建权限
+# 创建服务账号
 kubectl create serviceaccount --namespace kube-system tiller
-# 
+# 创建服务角色
 kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admin --serviceaccount=kube-system:tiller
-# 
+# 将账号与角色进行绑定
 kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec":{"serviceAccount":"tiller"}}}}'
 ```
 
