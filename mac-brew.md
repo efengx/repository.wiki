@@ -77,6 +77,11 @@
 % nvm use <version>
 ```
 
+# 安装基本工具
+```bash
+brew install wget
+```
+
 # 重新安装python3
 ```bash
 % brew remove python3
