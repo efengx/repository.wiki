@@ -1,6 +1,8 @@
 # helm 安装
 ### 常规操作
 ```bash
+# 安装
+helm install gitlab-runner-1 .
 # 查看
 helm ls --tiller-namespace tiller-world
 # 删除
