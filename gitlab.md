@@ -15,6 +15,12 @@ sudo docker run --detach \
   gitlab/gitlab-ce:rc
 ```
 
+## docker registry 配置
+```bash
+# 更新配置信息
+
+```
+
 ## docker 修改 ssh 端口
 ```bash
 vi /etc/ssh/sshd_config
