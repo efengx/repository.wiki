@@ -51,5 +51,6 @@ apt-get install p7zip-full
 
 # centos 常用命令
 ```bash
-
+# 用于查询历史命令
+history
 ```
