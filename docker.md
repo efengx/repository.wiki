@@ -80,6 +80,14 @@ EOF
 % docker network inspect bridge
 ```
 
+# docker 镜像导入/导出命令
+```bash
+# 保存镜像
+docker save gcr.io/kubernetes-helm/tiller:v2.12.3 > export/tiller:v2.12.3
+# 加载镜像
+
+```
+
 # docker 可视化图形界面工具
 ```bash
 Portainer
