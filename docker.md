@@ -87,7 +87,7 @@ docker save gcr.io/kubernetes-helm/tiller:v2.12.3 > export/tiller:v2.12.3
 # 压缩本地镜像
 7z a -tzip tiller-2.12.3.zip tiller:v2.12.3
 # 解压本地镜像
-uzip tiller-2.12.3.zip
+unzip tiller-2.12.3.zip
 # 将本地镜像上传到docker
 docker load < tiller:v2.12.3
 ```
