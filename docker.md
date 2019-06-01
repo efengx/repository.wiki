@@ -92,6 +92,12 @@ unzip tiller-2_12_3.zip
 docker load < tiller:v2.12.3
 ```
 
+# docker 容器 registry 创建
+```bash
+# 创建容器镜像
+docker run -d -p 5001:5000 --name registry registry:2
+```
+
 # docker 可视化图形界面工具
 ```bash
 Portainer
