@@ -38,9 +38,11 @@ kubectl create namespace gitlab-ci
 helm repo add gitlab https://charts.gitlab.io
 helm init 
 # 安装
-helm install --namespace gitlab-ci --name java-runner . gitlab/gitlab-runner
+helm install --namespace gitlab-ci --name java-runner .
+# gitlab/gitlab-runner
 # 更新
-helm upgrade --namespace gitlab-ci java-runner . gitlab/gitlab-runner
+helm upgrade --namespace gitlab-ci java-runner .
+# gitlab/gitlab-runner
 
 # 查询 list
 helm list
