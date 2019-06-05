@@ -88,7 +88,13 @@
 - XFS: 5(28833) possible memory Allocation Deadlock in kmem_alloc (mode:0x8250 )
 ```bash
 内存碎片化比较严重
-
+# 对操作系统进行内存碎片化处理
+echo 1 > /proc/sys/vm/drop_caches
+# 用来确定系统开始回收内存的阀值，控制系统的空闲内存。值越高，内核越早开始回收内存，空闲内存越高。
+/proc/sys/vm/min_free_kbytes
+echo 4194304 > /proc/sys/vm/min_free_kbytes
+# 查看内存碎片
+cat /proc/buddyinfo
 ```
 
 # 将pod分配给指定节点
