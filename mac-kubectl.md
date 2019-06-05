@@ -92,6 +92,7 @@
 echo 1 > /proc/sys/vm/drop_caches
 # 用来确定系统开始回收内存的阀值，控制系统的空闲内存。值越高，内核越早开始回收内存，空闲内存越高。
 /proc/sys/vm/min_free_kbytes
+# 设置内存小于4G时执行内存回收
 echo 4194304 > /proc/sys/vm/min_free_kbytes
 # 查看内存碎片
 cat /proc/buddyinfo
