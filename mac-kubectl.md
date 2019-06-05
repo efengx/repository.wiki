@@ -84,6 +84,13 @@
 % kubectl get ing -n epihero-system
 ```
 
+# 问题
+- XFS: 5(28833) possible memory Allocation Deadlock in kmem_alloc (mode:0x8250 )
+```bash
+内存碎片化比较严重
+
+```
+
 # 将pod分配给指定节点
 ```bash
 # 列出节点
