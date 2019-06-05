@@ -88,6 +88,8 @@
 - XFS: 5(28833) possible memory Allocation Deadlock in kmem_alloc (mode:0x8250 )
 ```bash
 内存碎片化比较严重
+# 解决问题的方法（清除缓存），不是解决方案
+sync && echo 3 > /proc/sys/vm/drop_caches
 # 对操作系统进行内存碎片化处理
 echo 1 > /proc/sys/vm/drop_caches
 # 用来确定系统开始回收内存的阀值，控制系统的空闲内存。值越高，内核越早开始回收内存，空闲内存越高。
