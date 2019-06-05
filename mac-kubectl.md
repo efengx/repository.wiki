@@ -95,6 +95,18 @@ echo 1 > /proc/sys/vm/drop_caches
 echo 4194304 > /proc/sys/vm/min_free_kbytes
 # 查看内存碎片
 cat /proc/buddyinfo
+# linux 内存碎片化 - 1
+[root@k8s-master ~]# cat /proc/buddyinfo
+Node 0, zone      DMA      1      0      1      1      1      0      0      0      0      1      3 
+Node 0, zone    DMA32   3619    442     96     31      9      7      4      2      2     17    144 
+Node 0, zone   Normal  33005   2557    528     54     15      4      1      0      2   1449   2628 
+Node 1, zone   Normal 114285  58953  18771   6512   1702    647    324    238    181   1761   3910
+# linux 内存碎片化 - 2
+[root@k8s-worker-node1 ~]# cat /proc/buddyinfo
+Node 0, zone      DMA      0      1      1      1      0      1      1      0      1      1      3 
+Node 0, zone    DMA32   2946   4434   1335    203     25      9      6    792   1115      0      0 
+Node 0, zone   Normal  20951  55410  15854   3437   1009    360    246    449   2239   1196   2916 
+Node 1, zone   Normal   4017   1066    211     74     63    633    361    215    519   1125   5620
 ```
 
 # 将pod分配给指定节点
