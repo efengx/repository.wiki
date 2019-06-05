@@ -45,7 +45,7 @@ helm upgrade --namespace gitlab-ci java-runner . gitlab/gitlab-runner
 # 查询 list
 helm list
 # 删除
-helm delete java-runner
+helm delete --namespace gitlab-ci java-runner
 helm del --purge java-runner
 ```
 
