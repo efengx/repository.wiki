@@ -30,6 +30,22 @@ port: 26
 systemctl restart sshd
 ```
 
+## gitlab-runner
+```bash
+# 创建命名空间
+kubectl create namespace gitlab-ci
+# 初始化
+helm repo add gitlab https://charts.gitlab.io
+helm init 
+# 安装
+helm install --namespace gitlab-ci --name java-runner .
+# 查询 list
+helm list
+# 删除
+helm delete java-runner
+helm del --purge java-runner
+```
+
 ## 参考资料
 [docker setup gitlab](https://docs.gitlab.com/omnibus/docker/)
 [gitlab配置文档](https://docs.gitlab.com/ee/user/project/clusters/index.html#security-implications)  
