@@ -99,17 +99,50 @@ echo 4194304 > /proc/sys/vm/min_free_kbytes
 # 查看内存碎片
 cat /proc/buddyinfo
 # linux 内存碎片化 - master
+## 清理前 
 [root@k8s-master ~]# cat /proc/buddyinfo
 Node 0, zone      DMA      1      0      1      1      1      0      0      0      0      1      3 
 Node 0, zone    DMA32   3619    442     96     31      9      7      4      2      2     17    144 
 Node 0, zone   Normal  33005   2557    528     54     15      4      1      0      2   1449   2628 
 Node 1, zone   Normal 114285  58953  18771   6512   1702    647    324    238    181   1761   3910
+[root@k8s-master ~]# free -m
+              total        used        free      shared  buff/cache   available
+Mem:          64147        5448       35277        3221       23422       50912
+Swap:             0           0           0
+## 清理后
+[root@k8s-master ~]# cat /proc/buddyinfo
+Node 0, zone      DMA      1      0      1      1      1      0      0      0      0      1      3 
+Node 0, zone    DMA32  47841  28632  11995   3797   1128    460    326    180    122     85    180 
+Node 0, zone   Normal 404119 228447  87553  22262   6361   3509   2372   1251    628   1711   3005 
+Node 1, zone   Normal 254070 149023  71061  22176   7643   4170   2580   1596    848   2110   4377
+[root@k8s-master ~]# free -m
+              total        used        free      shared  buff/cache   available
+Mem:          64147        5457       54569        3221        4119       54598
+Swap:             0           0           0
+
 # linux 内存碎片化 - worker
+## 清理前
 [root@k8s-worker-node1 ~]# cat /proc/buddyinfo
 Node 0, zone      DMA      0      1      1      1      0      1      1      0      1      1      3 
 Node 0, zone    DMA32   2946   4434   1335    203     25      9      6    792   1115      0      0 
 Node 0, zone   Normal  20951  55410  15854   3437   1009    360    246    449   2239   1196   2916 
 Node 1, zone   Normal   4017   1066    211     74     63    633    361    215    519   1125   5620
+[root@k8s-worker-node1 ~]# free -m
+              total        used        free      shared  buff/cache   available
+Mem:          64148        3061       44725        3245       16362       55735
+Swap:             0           0           0
+### 清理后
+[root@k8s-worker-node1 ~]# cat /proc/buddyinfo
+Node 0, zone      DMA      0      1      1      1      0      1      1      0      1      1      3 
+Node 0, zone    DMA32  30035  21580   9466   2786   1129    649    411    854   1137      0      1 
+Node 0, zone   Normal 333008 200667  81718  23104   6638   2885   2681   1760   3120   1269   3002 
+Node 1, zone   Normal  31355  55403  23491  16782   9802   5062   1880    825    782   1204   5634
+[root@k8s-worker-node1 ~]# sync && echo 3 > /proc/sys/vm/drop_caches
+[root@k8s-worker-node1 ~]# free -m
+              total        used        free      shared  buff/cache   available
+Mem:          64148        3080       56833        3253        4234       56857
+Swap:             0           0           0
+
 ```
 
 # 将pod分配给指定节点
