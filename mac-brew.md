@@ -75,6 +75,8 @@
 % nvm current
 # 切换到指定版本
 % nvm use <version>
+# 安装最新版本
+nvm install stable
 ```
 
 # 安装基本工具
