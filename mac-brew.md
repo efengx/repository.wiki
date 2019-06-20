@@ -77,6 +77,8 @@
 % nvm use <version>
 # 安装最新版本
 nvm install stable
+# 设置默认的 npm 版本
+nvm alias default <version>
 ```
 
 # 安装基本工具
