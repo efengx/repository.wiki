@@ -103,3 +103,9 @@ docker run -d -p 5000:5000 -p 5001:5001 -v /opt/data/registry:/tmp/registry --na
 docker volume create portainer_data
 docker run -d -p 9000:9000 --name portainer --restart always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer
 ```
+
+# kubernetes 相关 docker 排查命令
+```bash
+# 查看docker image的id
+docker run --rm -it example-image id
+```
