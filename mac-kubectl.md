@@ -40,7 +40,10 @@
 
 # apply
 ```bash
-% kubectl apply -f [file] -n [namespace]
+# 根据yml文件进行创建操作
+kubectl apply -f [file] -n [namespace]
+# 根据yml文件进行删除操作
+kubectl delete -f [file.yml] -n [namespace]
 ```
 
 # 常用
