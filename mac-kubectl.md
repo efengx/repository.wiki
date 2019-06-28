@@ -142,7 +142,14 @@ Node 1, zone   Normal  31355  55403  23491  16782   9802   5062   1880    825   
               total        used        free      shared  buff/cache   available
 Mem:          64148        3080       56833        3253        4234       56857
 Swap:             0           0           0
+```
 
+# pv挂载权限问题
+```bash
+# 注意观察 node 机器位置
+chmod -R 777 /data/mysql-1-pv
+chmod -R 777 /data/redis-1-pv
+# 配置 security 配置选项 [详细文档](https://kubernetes.io/docs/tasks/configure-pod-container/security-context/)
 ```
 
 # 将pod分配给指定节点
@@ -159,3 +166,4 @@ Swap:             0           0           0
 # view the pod under the node
 # kubectl get pods -o wide --all-namespaces | grep <YOUR-NODE>
 ```
+
