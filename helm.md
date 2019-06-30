@@ -31,6 +31,8 @@ helm install stable/redis-ha -f stable/redis-ha/redis-ha-values-custom.yaml --na
 helm repo add gitlab https://charts.gitlab.io
 # 安装 gitlab-runner
 helm install gitlab/gitlab-runner -f ./test-values.yaml --name test-gitlab-runner --namespace=test-gitlab-ci
+# 更新
+helm upgrade gitlab/gitlab-runner -f ./test-values.yaml --name test-gitlab-runner --namespace=test-gitlab-ci
 ```
 
 
