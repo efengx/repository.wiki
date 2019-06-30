@@ -8,6 +8,8 @@ helm ls --tiller-namespace tiller-world
 # 删除
 helm delete gitlab-runner-1 --tiller-namespace tiller-world
 helm delete mysql-1 --tiller-namespace tiller-world
+# 完全删除
+helm del --purge test-gitlab-runner
 ```
 ### 权限
 ```bash
