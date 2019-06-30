@@ -21,6 +21,8 @@ kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"templat
 
 ### 安装集群
 ```bash
+# 更新本地 repo
+helm repo update
 # 安装 redis 集群
 helm install stable/redis-ha -f stable/redis-ha/redis-ha-values-custom.yaml --name redis-ha --namespace=redis
 # 安装 gitlab-runner
