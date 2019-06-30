@@ -21,6 +21,8 @@ kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"templat
 
 ### 安装集群
 ```bash
+# 查看本地 repo
+helm search
 # 更新本地 repo
 helm repo update
 # 安装 redis 集群
