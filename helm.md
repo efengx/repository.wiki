@@ -5,6 +5,8 @@
 helm install gitlab-runner-1 .
 # 查看
 helm ls --tiller-namespace tiller-world
+# 查看全部
+helm list -a
 # 删除
 helm delete gitlab-runner-1 --tiller-namespace tiller-world
 helm delete mysql-1 --tiller-namespace tiller-world
