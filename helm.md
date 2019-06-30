@@ -1,5 +1,5 @@
 # helm 安装
-### 常规操作
+### 基本用法
 ```bash
 # 安装
 helm install gitlab-runner-1 .
