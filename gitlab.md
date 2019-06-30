@@ -26,8 +26,6 @@ nginx['listen_port'] = 80
 # https
 gitlab_rails['gitlab_ssh_host'] = '10.0.2.15'
 gitlab_rails['gitlab_shell_ssh_port'] = 2222
-## 修改对应的 nginx
-nginx['listen_https'] = 443
 ```
 
 ## docker registry 配置
