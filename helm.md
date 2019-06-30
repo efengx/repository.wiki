@@ -19,6 +19,14 @@ kubectl create clusterrolebinding tiller-cluster-rule --clusterrole=cluster-admi
 kubectl patch deploy --namespace kube-system tiller-deploy -p '{"spec":{"template":{"spec":{"serviceAccount":"tiller"}}}}'
 ```
 
+### 安装集群
+```bash
+# 安装 redis 集群
+helm install stable/redis-ha -f stable/redis-ha/redis-ha-values-custom.yaml --name redis-ha --namespace=redis
+# 安装 gitlab-runner
+helm install gitlab/gitlab-runner -f ./test-values.yaml --name test-gitlab-runner --namespace=test-gitlab-ci
+```
+
 
 ## 参考资料
 [helm docs](https://helm.sh/docs/)
