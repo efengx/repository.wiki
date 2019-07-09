@@ -22,6 +22,14 @@ cd linux-amd64/
 cp helm /usr/local/bin
 ```
 
+# 创建软链接
+```bash
+# 挂载 nfs
+ln -s /home/app/data /data
+# 挂载 gitlab 文件
+ln -s /home/app/srv /srv
+```
+
 # centos 配置代理
 ```bash
 # 所有用户代理
