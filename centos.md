@@ -26,8 +26,10 @@ cp helm /usr/local/bin
 ```bash
 # 挂载 nfs
 ln -s /home/app/data /data
+
 # 挂载 gitlab 文件
 ln -s /home/app/srv /srv
+# 配置 gitlab 文件权限
 ```
 
 # centos 配置代理
