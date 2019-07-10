@@ -54,7 +54,28 @@ fdisk -l
 vim /etc/fstab
 # 查看磁盘使用情况
 parted -l
+```
 
+# 查看linux 系统硬件信息
+```bash
+# 查找usb设备
+lsusb
+# 查找pcmcia设备
+lspcmcia
+# 查找pci设备，列出所有的pcm设备
+lspci
+# 查看 cpu 信息
+cat /proc/cpuinfo
+# 查看板卡信息
+cat /proc/pci
+# 查看pci信息 (相比cat /proc/pci 更直观)
+lspci
+# 查看内存信息
+cat /proc/meminfo
+# 查看 USB 设备
+cat /proc/bus/usb/devices
+# 查看键盘和鼠标
+cat /proc/bus/input/devices
 ```
 
 # centos 配置代理
