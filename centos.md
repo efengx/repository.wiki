@@ -90,7 +90,7 @@ mount -t ntfs-3g /dev/sda1 sda1
 # 安装 smartmontools
 yum install smartmontools
 # 查看磁盘信息
-smartctl -i /dev/sdb
+smartctl -i /dev/sda
 ```
 
 # centos 配置代理
