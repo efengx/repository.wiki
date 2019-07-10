@@ -80,6 +80,11 @@ cat /proc/bus/input/devices
 blkid
 ```
 
+# 安装挂载 ntfs 磁盘
+```bash
+yum install fuse ntfs-3g -y
+```
+
 # centos 配置代理
 ```bash
 # 所有用户代理
