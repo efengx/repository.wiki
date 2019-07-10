@@ -76,6 +76,8 @@ cat /proc/meminfo
 cat /proc/bus/usb/devices
 # 查看键盘和鼠标
 cat /proc/bus/input/devices
+# 查看系统正在使用的设备
+blkid
 ```
 
 # centos 配置代理
