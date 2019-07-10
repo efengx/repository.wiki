@@ -36,8 +36,22 @@ ln -s /home/app/srv /srv
 ```bash
 磁盘分区模式：GPT
 文件系统：传统的fdisk分区不支持2T以上的磁盘分区，而parted分区可以支持，而ext4格式不支持16T以上的磁盘空间分区，必须使用xfs分区；
-# 安装 xfs 分区
+# 安装 xfs 软件包
 yum install xfs*
+# 加载 xfs
+modprobe xfs
+# 查看是否安装成功
+[root@k8s-worker-node1 ~]# lsmod | grep xfs
+xfs                   997127  3 
+libcrc32c              12644  3 xfs,nf_nat,nf_conntrack
+# 查看当前分区挂载状态
+df -lTh
+# 查看硬盘分区状态
+fdisk -l
+# 用 XFS 来进行格式化
+
+# 添加开机启动自动挂载
+vim /etc/fstab
 
 ```
 
