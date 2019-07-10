@@ -36,6 +36,9 @@ ln -s /home/app/srv /srv
 ```bash
 磁盘分区模式：GPT
 文件系统：传统的fdisk分区不支持2T以上的磁盘分区，而parted分区可以支持，而ext4格式不支持16T以上的磁盘空间分区，必须使用xfs分区；
+# 安装 xfs 分区
+yum install xfs*
+
 ```
 
 # centos 配置代理
