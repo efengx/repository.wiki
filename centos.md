@@ -82,7 +82,10 @@ blkid
 
 # 安装挂载 ntfs 磁盘
 ```bash
+# 安装 ntfs-3g 
 yum install fuse ntfs-3g -y
+# 挂载磁盘
+mount -t ntfs-3g /dev/sda1 sda1
 ```
 
 # centos 配置代理
