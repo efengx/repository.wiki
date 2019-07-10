@@ -52,6 +52,8 @@ fdisk -l
 
 # 添加开机启动自动挂载
 vim /etc/fstab
+# 查看磁盘使用情况
+parted -l
 
 ```
 
