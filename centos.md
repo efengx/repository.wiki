@@ -54,7 +54,8 @@ fdisk -l
 vim /etc/fstab
 # 查看磁盘使用情况 (fdisk) 分区
 parted -l
-#
+# 查看磁盘情况
+parted -l /dev/sda
 ```
 
 # 查看linux 系统硬件信息
