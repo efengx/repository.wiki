@@ -319,6 +319,7 @@ docker tag registry.aliyuncs.com/google_containers/pause:3.1 k8s.gcr.io/pause:3.
 docker tag registry.aliyuncs.com/google_containers/etcd:3.3.10 k8s.gcr.io/etcd:3.3.10
 docker tag registry.aliyuncs.com/google_containers/coredns:1.3.1 k8s.gcr.io/coredns:1.3.1
 
+docker tag registry.aliyuncs.com/google_containers/tiller:v2.14.3 gcr.io/kubernetes-helm/tiller:v2.14.3
 
 # 查看操作系统版本
 locale
@@ -334,28 +335,61 @@ sudo groupadd docker
 sudo usermod -aG docker $USER
 # 重启docker
 
+# kubernetes 生成转发密钥。（如遇到：Permission denied 问题。使用 root 用户进行运行）
+# 生成client-certificate-data
+grep 'client-certificate-data' ~/.kube/config | head -n 1 | awk '{print $2}' | base64 -d >> kubecfg.crt
+
+# 生成client-key-data
+grep 'client-key-data' ~/.kube/config | head -n 1 | awk '{print $2}' | base64 -d >> kubecfg.key
 
 # ssl
-# 生成私钥
+# 创建密钥目录
+sudo mkdir /etc/nginx/ca
+cd /etc/nginx/ca
+# 生成私钥（天翼云 kubernetes dashboard）
 openssl genrsa -out server.key -des3 -passout pass:123456 2048
+# or (公司PC计算机)
+sudo openssl genrsa -out server.key -des3 -passout pass:fengxiang 2048
+
 # 生成 csr 请求
 openssl req -new -key server.key -out server.csr
+> Country Name:(国家) CN
+> State or Province Name:(省份) GD
+> Locality Name:(城市) GZ
+> Organization Name:(公司) CNI
+> Organiztional Unit Name:(部门) TED
+> Common Name:(网站域名/IP) 192.1.40.135
+> Email Address:(选填)
+> A challenge password:(选填)
+> An optional company name:(选填)
+
 # 生成 CA 证书
 openssl req -new -x509 -key server.key -out ca.crt -days 3650
+> password for feng: fengxiang
+# ---
+> Country Name:(国家) CN
+> State or Province Name:(省份) GD
+> Locality Name:(城市) GZ
+> Organization Name:(公司) CNI
+> Organiztional Unit Name:(部门) TED
+> Common Name:(网站域名/IP) 192.1.40.135
+> Email Address:(邮箱)
 
 # 备份密钥文件
 cp server.key server.key.org
 # 去除文件口令
 openssl rsa -in server.key.org -out server.key
 
-
 # nginx 配置 ssl 代理转发
+vim /etc/nginx/conf.d/default.conf
 server {
         listen                          8002;
         ssl                             on;
 
-        ssl_certificate                 /root/kube/ca/113.125.59.190.crt;
-        ssl_certificate_key             /root/kube/ca/113.125.59.190.key;
+        # ssl_certificate                 /root/kube/ca/113.125.59.190.crt;
+        # ssl_certificate_key             /root/kube/ca/113.125.59.190.key;
+        ssl_certificate                 ca/ca.crt;
+        ssl_certificate_key             ca/server.key;
 
         ssl_protocols                   TLSv1.1 TLSv1.2;
         ssl_ciphers                     '!aNULL:kECDH+AESGCM:ECDH+AESGCM:RSA+AESGCM:kECDH+AES:ECDH+AES:RSA+AES:';
@@ -363,13 +397,16 @@ server {
         ssl_session_cache               shared:SSL:10m;
 
         location / {
+                # proxy_ssl_trusted_certificate   /etc/kubernetes/pki/ca.crt;     # Kubernetes CA证书
+                # proxy_ssl_certificate           /root/kube/ca/kubecfg.crt;      # 客户端证书
+                # proxy_ssl_certificate_key       /root/kube/ca/kubecfg.key;
+
                 proxy_ssl_trusted_certificate   /etc/kubernetes/pki/ca.crt;     # Kubernetes CA证书
-                proxy_ssl_certificate           /root/kube/ca/kubecfg.crt;      # 客户端证书
-                proxy_ssl_certificate_key       /root/kube/ca/kubecfg.key;
+                proxy_ssl_certificate           ca/kubecfg.crt;      # 客户端证书
+                proxy_ssl_certificate_key       ca/kubecfg.key;
                 proxy_ssl_session_reuse         on;
                 proxy_pass                      https://10.96.238.110;
         }
-
 }
 ```
 
@@ -393,15 +430,44 @@ systemctl status snap.kube-apiserver.daemon
 kubeadm init --ignore-preflight-errors=all
 mkdir /var/lib/kubelet/pods
 
-# 查看 状态
-
-# 获取 kubectl 登陆ip
-kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | grep admin-user | awk '{print $1}')
-
-
 # 
 
 
+```
+
+# 阿里云安装 kubernetes
+```bash
+# 确保关闭交换空间
+sudo swapoff -a
+# 永久关闭需要编辑 `/etc/fstab` 注释掉 `swap` 所在行
+
+# 获取最新 Kubernetes 版本号
+KUBERNETES_RELEASE_VERSION="$(curl -sSL https://dl.k8s.io/release/stable.txt)"
+
+# 可以用下面的命令列出 kubeadm 需要的 images
+kubeadm config images list --kubernetes-version=${KUBERNETES_RELEASE_VERSION}
+
+# 集群初始化（init.yml文件中配置了使用阿里的镜像仓库）
+sudo kubeadm init --config init.yml
+# 或者执行(忽略Docker版本检查)
+sudo kubeadm init --config init.yml --ignore-preflight-errors=SystemVerification
+
+# Master Isolation (if single-machine Kubernetes cluster )
+$ kubectl taint nodes --all node-role.kubernetes.io/master-
+
+# 安装 flannel
+wget https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
+kubectl apply  -f kube-flannel.yml
+# or (可以提前先执行 docker pull quay.io/coreos/flannel:v0.11.0-amd64 )
+kubectl apply -f wget https://raw.githubusercontent.com/coreos/flannel/master/Documentation/kube-flannel.yml
+
+# 安装 kubernetes dashboard
+kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/master/aio/deploy/recommended.yaml
+
+# 获取 kubectl 登陆ip (天翼云 user)
+kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | grep admin-user | awk '{print $1}')
+# or (公司PC电脑)
+kubectl -n kubernetes-dashboard describe secret $(kubectl -n kubernetes-dashboard get secret | grep kubernetes-dashboard-admin | awk '{print $1}')
 ```
 
 # 问题处理
@@ -423,3 +489,4 @@ sudo apt-get update
 [nginx 转发 kubernetes dashboard 请求](https://blog.csdn.net/ygqygq2/article/details/81563377)
 [nginx 配置ssl 证书](https://blog.csdn.net/Holmofy/article/details/79261123)
 [ubuntu 时区修改](https://blog.csdn.net/zhengchaooo/article/details/79500032)
+[kubernetes for aliyun](https://github.com/maguowei/gotok8s)
