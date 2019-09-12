@@ -53,8 +53,12 @@ docker volume create portainer_data
 docker volume ls
 docker volume inspect portainer_data
 docker volume rm portainer_data
-# 安装1
+# 安装 portainer (username: feng password: fengxiang )
 docker run -d -p 8000:8000 -p 9000:9000 --name portainer-test --restart always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer:1.21.0
+
+# 安装 gitlab
+
+
 # 重启 kubeadm
 kubeadm init --kubernetes-version=v1.14.1 --pod-network-cidr=10.244.0.0/16
 
@@ -85,7 +89,7 @@ kubeadm reset
 # 清楚缓存
 echo 3 > /proc/sys/vm/drop_caches
 journalctl -fu docker
-journalctl -ul docker
+journalctl -l -u docker
 
 # 添加docker环境变量
 export DOCKER_HOST="tcp://0.0.0.0:2375"
@@ -468,6 +472,17 @@ kubectl apply -f https://raw.githubusercontent.com/kubernetes/dashboard/master/a
 kubectl -n kube-system describe secret $(kubectl -n kube-system get secret | grep admin-user | awk '{print $1}')
 # or (公司PC电脑)
 kubectl -n kubernetes-dashboard describe secret $(kubectl -n kubernetes-dashboard get secret | grep kubernetes-dashboard-admin | awk '{print $1}')
+
+
+# 安装 phpmyadmin
+docker run --name phpmyadmin -d -e PMA_ARBITRARY=1 -p 8080:80 phpmyadmin/phpmyadmin
+```
+
+# kubelet gc 回收
+```bash
+# 查看 磁盘使用 情况
+df -lh /var
+
 ```
 
 # 问题处理
@@ -480,6 +495,27 @@ rm -r ./*
 
 # 重新更新
 sudo apt-get update
+
+# 修改时区
+tzselect
+ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+# 更改时区
+sudo timedatectl set-timezone 'Asia/Shanghai'
+
+# 查询硬件的时间
+sudo hwclock
+sudo hwclock -w
+
+# 查看大文件(安装文件大小进行排序)
+find / -type f -size +100M -print0 | xargs -0 du -h | sort -nr
+
+# 清除大日志文件
+echo " " > /var/log/kern.log
+echo " " > /var/log/syslog
+
+# 自动清除日志文件（每三分钟覆盖一次）
+*/3 * * * * echo " " > /var/log/kern.log
+*/3 * * * * echo " " > /var/log/syslog
 ```
 
 # 参考资料
@@ -488,5 +524,9 @@ sudo apt-get update
 [frp 内网穿透](https://blog.csdn.net/u013144287/article/details/78589643)
 [nginx 转发 kubernetes dashboard 请求](https://blog.csdn.net/ygqygq2/article/details/81563377)
 [nginx 配置ssl 证书](https://blog.csdn.net/Holmofy/article/details/79261123)
-[ubuntu 时区修改](https://blog.csdn.net/zhengchaooo/article/details/79500032)
+[ubuntu 时区修改](https://ivanzz1001.github.io/records/post/linuxops/2018/02/06/linux-timezone)
+[ubuntu 时间设置](https://blog.gtwang.org/linux/howto-set-date-time-from-linux-command-prompt/)
+[ubuntu 时间设置](https://www.cnblogs.com/keithtt/p/7339929.html)
 [kubernetes for aliyun](https://github.com/maguowei/gotok8s)
+[kubernetes 动态卷配置](https://kubernetes.io/docs/concepts/storage/dynamic-provisioning/)
+[nacos k8s 安装配置](https://nacos.io/zh-cn/docs/use-nacos-with-kubernetes.html)
