@@ -384,6 +384,9 @@ cp server.key server.key.org
 # 去除文件口令
 openssl rsa -in server.key.org -out server.key
 
+# 安装 nginx
+apt-get update
+apt-get install nginx
 # nginx 配置 ssl 代理转发
 vim /etc/nginx/conf.d/default.conf
 server {
